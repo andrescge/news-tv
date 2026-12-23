@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T21:57:39.287Z",
+  "generatedAt": "2026-12-23T02:20:21.140Z",
   "stories": [
     {
       "id": "72b4380a9fc19ef0bfc7",
@@ -83,34 +83,18 @@
       "access": "open"
     },
     {
-      "id": "e75a7ded9518793422d4",
+      "id": "c4346e1acf1f715e514b",
       "sourceId": "primicias",
       "category": "ecuador",
       "kind": "news",
-      "title": "Código Monetario: Estos son los cambios que establece la reforma sobre los consumos no autorizados con tarjetas",
-      "excerpt": "La reforma al Código Monetario establece que si en 30 días la entidad financiera no resuelve un reclamo por un consumo no autorizado, se entenderá que lo acepta y deberá devolver el dinero al cliente.",
-      "url": "https://www.primicias.ec/economia/codigo-monetario-cambios-reforma-consumos-tarjetas-credito-debito-140067/",
+      "title": "Navidad y Año Nuevo: así atenderán los bancos privados durante los feriados en Ecuador",
+      "excerpt": "La Asociación de Bancos Privados de Ecuador (Asobanca) informó cómo será la atención de estas instituciones durante los feriados por Navidad y Año Nuevo.",
+      "url": "https://www.primicias.ec/economia/bancos-atencion-feriados-navidad-ano-nuevo-ecuador-140092/",
       "source": "Primicias",
       "sourceUrl": "https://www.primicias.ec/rss/economia.xml",
       "via": "",
       "language": "es",
-      "publishedAt": "2026-12-22T21:32:32.000Z",
-      "tier": 1,
-      "access": "open"
-    },
-    {
-      "id": "77f005b692d9bceec076",
-      "sourceId": "elcomercio-ec",
-      "category": "ecuador",
-      "kind": "news",
-      "title": "Bancos ya no podrán cobrarle mora en tarjetas de crédito si paga el mínimo",
-      "excerpt": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdDBTaFhXaThTZllIZ0JiRk5DcjBSOWs0dVR1c1hsTlh6WWdWbFRIckVIQVM2cy15ZU96VzQ5QkZPbnJZel9MMWhFTVdnYTVVRWh2bW1pVXA3SThadHhPcHRrc3dTQnZBMEk4em5tc0lPV2dxTmt3NE1YN0NDQVFxTlpOck04dDRSMGJyNEk2V1N2R0VySVMybHB5dEdVQmctWjI5Q20wbm9NRkNx?oc=5",
-      "source": "El Comercio",
-      "sourceUrl": "https://www.elcomercio.com/",
-      "via": "Vía Google News",
-      "language": "es",
-      "publishedAt": "2026-12-22T00:44:04.000Z",
+      "publishedAt": "2026-12-22T22:39:08.000Z",
       "tier": 1,
       "access": "open"
     },
@@ -407,6 +391,22 @@
       }
     },
     {
+      "id": "77f005b692d9bceec076",
+      "sourceId": "elcomercio-ec",
+      "category": "ecuador",
+      "kind": "news",
+      "title": "Bancos ya no podrán cobrarle mora en tarjetas de crédito si paga el mínimo",
+      "excerpt": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdDBTaFhXaThTZllIZ0JiRk5DcjBSOWs0dVR1c1hsTlh6WWdWbFRIckVIQVM2cy15ZU96VzQ5QkZPbnJZel9MMWhFTVdnYTVVRWh2bW1pVXA3SThadHhPcHRrc3dTQnZBMEk4em5tc0lPV2dxTmt3NE1YN0NDQVFxTlpOck04dDRSMGJyNEk2V1N2R0VySVMybHB5dEdVQmctWjI5Q20wbm9NRkNx?oc=5",
+      "source": "El Comercio",
+      "sourceUrl": "https://www.elcomercio.com/",
+      "via": "Vía Google News",
+      "language": "es",
+      "publishedAt": "2026-12-22T00:44:04.000Z",
+      "tier": 1,
+      "access": "open"
+    },
+    {
       "id": "33dc44c652b6bc7cb64b",
       "sourceId": "elcomercio-ec",
       "category": "ecuador",
@@ -526,7 +526,7 @@
       "sourceUrl": "https://www.lahora.com.ec/",
       "via": "Vía Google News",
       "language": "es",
-      "publishedAt": "2026-12-14T13:05:52.000Z",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
       "tier": 1,
       "access": "open",
       "editorial": {
@@ -1635,6 +1635,22 @@
       "access": "open"
     },
     {
+      "id": "746a8bb9ebb48c02b5e3",
+      "sourceId": "thepaypers",
+      "category": "pagos",
+      "kind": "news",
+      "title": "Open Banking Expo Canada 2027 - 11th March",
+      "excerpt": "",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaHlXcVJjd2xGQjY2UXdTRnhNVDlfYUJFZVdOZWlGbzVTMWpGa29fa1oyZzBidGtfbE1LZHdPcXhsRlhFRzI4RUNkVklIeWg3WTBIdUxYbS1HV1NQQ2VGdWRFeGtaaTdheEl3MDk4VGc3Z1dDQ0o5V05lWE1QT3QwXzd3?oc=5",
+      "source": "The Paypers",
+      "sourceUrl": "https://thepaypers.com/",
+      "via": "Vía Google News",
+      "language": "en",
+      "publishedAt": "2026-12-22T18:56:34.000Z",
+      "tier": 2,
+      "access": "open"
+    },
+    {
       "id": "ee2d06087a5c0e934762",
       "sourceId": "thepaypers",
       "category": "pagos",
@@ -1671,68 +1687,20 @@
       ]
     },
     {
-      "id": "d4b21ec4399cbea05cb1",
-      "sourceId": "thepaypers",
+      "id": "954e9399681c635e38c0",
+      "sourceId": "pymnts",
       "category": "pagos",
       "kind": "news",
-      "title": "DIB shareholders approve acquisition of Emirates Islamic Bank",
-      "excerpt": "",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRlFVVlc5WU5BUFd1OTg4N3V1UGtCbUpHNmpySXhTSTRUZ3JTWnVpVjR4U2Y4b1FvVzhNNkRNOW9vdFpvelc2SHNVSmM5QXh6WUxDWUtVaWtOSUVKZ1VrZFZZcGxhWndrNHBaS3ozTHBLc3dJY1pQRjlsRG5DVWZqTjE3RzdLZXFwZzZUVmdwZW9yejg2WWtwQWhwRDA0VEF0TWxMMkxZUWY0UHNWUnZXY041c0ZjQjd5NEtlQ2VjUjIzbGJTQWZ6Z2lXYlM?oc=5",
-      "source": "The Paypers",
-      "sourceUrl": "https://thepaypers.com/",
-      "via": "Vía Google News",
+      "title": "Fraud and Insurance Costs Raise the Price of Innovation for CFOs",
+      "excerpt": "The next question CFOs ask about artificial intelligence may have less to do with what the technology can save their businesses than what it will cost to insure them against what the technology can do. And as 2027 nears, savvy CFOs are already asking just that. Throughout 2026…",
+      "url": "https://www.pymnts.com/cybersecurity/risk-management/2026/fraud-and-insurance-costs-raise-the-price-of-innovation-for-cfos/",
+      "source": "PYMNTS",
+      "sourceUrl": "https://www.pymnts.com/feed/",
+      "via": "",
       "language": "en",
-      "publishedAt": "2026-12-22T17:36:14.000Z",
+      "publishedAt": "2026-12-22T22:25:52.000Z",
       "tier": 2,
       "access": "open"
-    },
-    {
-      "id": "8eb13b2db7877c06048c",
-      "sourceId": "americanbanker",
-      "category": "pagos",
-      "kind": "news",
-      "title": "Wisconsin bank plans slow-motion CEO changeover",
-      "excerpt": "Bank First’s longtime CEO, Mike Molepske, is planning to step down, but he may take as long as four years to hand the company’s reins to President Tim McFarlane.",
-      "url": "https://www.americanbanker.com/news/wisconsin-bank-plans-slow-motion-ceo-changeover",
-      "source": "American Banker",
-      "sourceUrl": "https://www.americanbanker.com/feed?rss=true",
-      "via": "",
-      "language": "en",
-      "publishedAt": "2026-12-22T18:16:11.000Z",
-      "tier": 2,
-      "access": "paywall"
-    },
-    {
-      "id": "289958cb14fe258b073e",
-      "sourceId": "americanbanker",
-      "category": "pagos",
-      "kind": "news",
-      "title": "Fincen issues updated cannabis guidance, but relief is limited",
-      "excerpt": "A guidance from the Treasury’s Financial Crime Enforcement Network cuts some red tape for banks serving some federally authorized cannabis businesses and affiliates, but the business remains an increasingly complex mix of federal and state restrictions.",
-      "url": "https://www.americanbanker.com/news/fincen-issues-updated-cannabis-guidance-but-relief-is-limited",
-      "source": "American Banker",
-      "sourceUrl": "https://www.americanbanker.com/feed?rss=true",
-      "via": "",
-      "language": "en",
-      "publishedAt": "2026-12-22T15:25:35.000Z",
-      "tier": 2,
-      "access": "paywall"
-    },
-    {
-      "id": "610fb9e41c0609d2c358",
-      "sourceId": "americanbanker",
-      "category": "pagos",
-      "kind": "news",
-      "title": "Banks can still serve communities despite fair lending rollbacks",
-      "excerpt": "The federal government’s efforts to rewrite the rules of fair lending have created confusion and uncertainty. But banks can continue to serve communities in need, building relationships that will outlast the current regulatory environment.",
-      "url": "https://www.americanbanker.com/opinion/banks-can-still-serve-communities-despite-fair-lending-rollbacks",
-      "source": "American Banker",
-      "sourceUrl": "https://www.americanbanker.com/feed?rss=true",
-      "via": "",
-      "language": "en",
-      "publishedAt": "2026-12-22T12:30:00.000Z",
-      "tier": 2,
-      "access": "paywall"
     },
     {
       "id": "ecaf41c614fd8cd21135",
@@ -1763,22 +1731,6 @@
       "via": "",
       "language": "en",
       "publishedAt": "2026-12-22T20:57:00.000Z",
-      "tier": 2,
-      "access": "open"
-    },
-    {
-      "id": "c20458fbea52e482e619",
-      "sourceId": "pymnts",
-      "category": "pagos",
-      "kind": "news",
-      "title": "BofA CEO Expects Increased Congressional Banking Oversight",
-      "excerpt": "Bank of America is expecting increased scrutiny of the financial industry from the incoming U.S. Congress. That’s according to CEO Brian Moynihan, who spoke Tuesday (Dec. 22) with Bloomberg News ahead of the new Democratic majorities in the U.S. House and Senate. As the…",
-      "url": "https://www.pymnts.com/legal/bank-regulation/2026/bofa-ceo-expects-increased-congressional-banking-oversight/",
-      "source": "PYMNTS",
-      "sourceUrl": "https://www.pymnts.com/feed/",
-      "via": "",
-      "language": "en",
-      "publishedAt": "2026-12-22T20:36:25.000Z",
       "tier": 2,
       "access": "open"
     },
@@ -1815,23 +1767,21 @@
       "access": "open"
     },
     {
-      "id": "5d3e167092d4fbf09210",
+      "id": "b29ced629f89596b4170",
       "sourceId": "paymentsdive",
       "category": "pagos",
       "kind": "news",
-      "title": "Stripe’s Bridge lands bank charter",
-      "excerpt": "The stablecoin infrastructure firm received final approval for a national trust charter from the Office of the Comptroller of the Currency this week.",
-      "url": "https://www.paymentsdive.com/news/stripes-bridge-lands-bank-charter/886574/",
+      "title": "BofA sharpens scam-fighting strategy",
+      "excerpt": "“What we’ve learned is that we have to keep reminding clients to take advantage of the tools that are available” as scam tactics become more sophisticated, said Jenn Ehresman, BofA’s head of consumer client protection.",
+      "url": "https://www.paymentsdive.com/news/bofa-sharpens-scam-fighting-strategy/886598/",
       "source": "Payments Dive",
       "sourceUrl": "https://www.paymentsdive.com/feeds/news/",
       "via": "",
       "language": "en",
-      "publishedAt": "2026-12-22T15:33:00.000Z",
+      "publishedAt": "2026-12-22T22:29:00.000Z",
       "tier": 2,
       "access": "open",
       "coverage": [
-        "FinTech Futures",
-        "The Paypers",
         "Banking Dive"
       ]
     },
@@ -1850,22 +1800,6 @@
       "publishedAt": "2026-12-22T14:35:00.000Z",
       "tier": 2,
       "access": "open"
-    },
-    {
-      "id": "247b43884f78fe7178dd",
-      "sourceId": "wsj-markets",
-      "category": "pagos",
-      "kind": "news",
-      "title": "Bank of America, JPMorgan Capital Requirements Left Unchanged Ahead of New Rule",
-      "excerpt": "The banks would have been required to increase the amount of capital they hold on their balance sheets under Fed regulations by the new year.",
-      "url": "https://www.wsj.com/finance/regulation/bank-of-america-jpmorgan-capital-requirements-left-unchanged-ahead-of-new-rule-75ce5c1f?mod=rss_markets_main",
-      "source": "The Wall Street Journal · Markets",
-      "sourceUrl": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain",
-      "via": "",
-      "language": "en",
-      "publishedAt": "2026-12-21T22:36:00.000Z",
-      "tier": 1,
-      "access": "paywall"
     },
     {
       "id": "fde36193432a4dbbd6bc",
@@ -1898,6 +1832,79 @@
       "publishedAt": "2026-12-22T12:16:57.000Z",
       "tier": 1,
       "access": "mixed"
+    },
+    {
+      "id": "706f0f2db89d67898c88",
+      "sourceId": "americanbanker",
+      "category": "pagos",
+      "kind": "news",
+      "title": "Stripe-owned Bridge gets final approval for trust charter",
+      "excerpt": "The stablecoin firm can now open a national trust bank subsidiary after meeting conditions laid out by the OCC earlier this year.",
+      "url": "https://www.americanbanker.com/news/stripe-owned-bridge-gets-final-approval-for-trust-charter",
+      "source": "American Banker",
+      "sourceUrl": "https://www.americanbanker.com/feed?rss=true",
+      "via": "",
+      "language": "en",
+      "publishedAt": "2026-12-22T22:05:45.000Z",
+      "tier": 2,
+      "access": "paywall",
+      "coverage": [
+        "Payments Dive",
+        "FinTech Futures",
+        "The Paypers",
+        "Banking Dive"
+      ]
+    },
+    {
+      "id": "8eb13b2db7877c06048c",
+      "sourceId": "americanbanker",
+      "category": "pagos",
+      "kind": "news",
+      "title": "Wisconsin bank plans slow-motion CEO changeover",
+      "excerpt": "Bank First’s longtime CEO, Mike Molepske, is planning to step down, but he may take as long as four years to hand the company’s reins to President Tim McFarlane.",
+      "url": "https://www.americanbanker.com/news/wisconsin-bank-plans-slow-motion-ceo-changeover",
+      "source": "American Banker",
+      "sourceUrl": "https://www.americanbanker.com/feed?rss=true",
+      "via": "",
+      "language": "en",
+      "publishedAt": "2026-12-22T18:16:11.000Z",
+      "tier": 2,
+      "access": "paywall"
+    },
+    {
+      "id": "f52dfca7393751669195",
+      "sourceId": "finextra",
+      "category": "pagos",
+      "kind": "news",
+      "title": "Amazon has partnered with Instinct to bring agentic commerce into shopping",
+      "excerpt": "",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdFdaWVU1ZENlWTZvdHloeXVRc3cwSUp6RDNJX05na2pWLWVtVG5uWmdYa2UxZ0cyb29TRzRyNUJpbDR3Y2JwNUhjUWxTTHhoQUlvVkFDQnEwTXZSaUNvVEJLUlA2WUZtbk91RklpcFlyNDhpQ2tnUUthZm9xY1B6ckItSFpXSXhodEhhS19XcmVGMXNPa3VUQVdFODU5RFNhMmtPQXNtUktSVzB5S2hJbTJKd1dBWk9S?oc=5",
+      "source": "Finextra Research",
+      "sourceUrl": "https://www.finextra.com/",
+      "via": "Vía Google News",
+      "language": "en",
+      "publishedAt": "2026-12-22T17:16:00.000Z",
+      "tier": 2,
+      "access": "open",
+      "coverage": [
+        "The Paypers"
+      ]
+    },
+    {
+      "id": "36ad3a7c63cfc2455b31",
+      "sourceId": "finextra",
+      "category": "pagos",
+      "kind": "news",
+      "title": "Checkout.com and Twin partner to power agentic commerce in Europe",
+      "excerpt": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZzdDZnB3ZHZIc0FLeHZmblVvZTk5UEpPRTQ1RkUwMzZ5NzdNbGJXNy1zRVZuRU1SOEI1YkFfazJ6eGdxS1JJRjFTbGhiblRWUTVzZEJ6VXQ5NHJQUlQtZ3EyNDlzenNYMVJJTjc5Y1RVUlRyV1k3cDd0em5aai1vbC1uZFdYR1R2ZEJjczZ0UTZYanlpd3RCU192Nk1WRXdQdUdJM3c0ZkduRzNjUmc?oc=5",
+      "source": "Finextra Research",
+      "sourceUrl": "https://www.finextra.com/",
+      "via": "Vía Google News",
+      "language": "en",
+      "publishedAt": "2026-12-22T16:45:00.000Z",
+      "tier": 2,
+      "access": "open"
     },
     {
       "id": "cbca4f6bcf9935f08e81",
@@ -1984,54 +1991,6 @@
       "publishedAt": "2026-12-21T11:00:00.000Z",
       "tier": 1,
       "access": "open"
-    },
-    {
-      "id": "f40d1498e22c3b7fd722",
-      "sourceId": "americanbanker",
-      "category": "pagos",
-      "kind": "news",
-      "title": "Fed caps GSIB surcharge at 2026 level ahead of new rule",
-      "excerpt": "By a vote of 4-3, the Federal Reserve Board agreed to keep the capital requirement applied to the largest banks in the country at or below their current level until the new framework goes into effect in 2028.",
-      "url": "https://www.americanbanker.com/news/fed-caps-gsib-surcharge-at-2026-level-ahead-of-new-rule",
-      "source": "American Banker",
-      "sourceUrl": "https://www.americanbanker.com/feed?rss=true",
-      "via": "",
-      "language": "en",
-      "publishedAt": "2026-12-21T21:38:26.000Z",
-      "tier": 2,
-      "access": "paywall"
-    },
-    {
-      "id": "39c8345d5523775a28f3",
-      "sourceId": "americanbanker",
-      "category": "pagos",
-      "kind": "news",
-      "title": "Block admits Cash App dropped a partner bank’s fraud rules",
-      "excerpt": "The company agreed that in April 2020 Cash App removed card and address checks its bank required, as it pushed to sign up customers for direct deposit.",
-      "url": "https://www.americanbanker.com/news/block-admits-cash-app-dropped-a-partner-bank-s-fraud-rules",
-      "source": "American Banker",
-      "sourceUrl": "https://www.americanbanker.com/feed?rss=true",
-      "via": "",
-      "language": "en",
-      "publishedAt": "2026-12-21T21:34:07.000Z",
-      "tier": 2,
-      "access": "paywall"
-    },
-    {
-      "id": "2163a5acbbed87825004",
-      "sourceId": "americanbanker",
-      "category": "pagos",
-      "kind": "news",
-      "title": "Brian Johnson officially confirmed as CFPB director",
-      "excerpt": "The Senate approved more than 100 nominations as a package in the final hours of the current Congress before lawmakers leave for holiday recess and the legislature switches over to Democratic control in January.",
-      "url": "https://www.americanbanker.com/news/brian-johnson-officially-confirmed-as-cfpb-director",
-      "source": "American Banker",
-      "sourceUrl": "https://www.americanbanker.com/feed?rss=true",
-      "via": "",
-      "language": "en",
-      "publishedAt": "2026-12-20T16:32:30.000Z",
-      "tier": 2,
-      "access": "paywall"
     },
     {
       "id": "725a5cc363c3c119275d",
@@ -2135,28 +2094,6 @@
       }
     },
     {
-      "id": "18c3a9db0b6ec6be50d1",
-      "sourceId": "pymnts",
-      "category": "pagos",
-      "kind": "news",
-      "title": "ESMA Urges EU Consumers to Pull Funds From Unlicensed Crypto Platforms",
-      "excerpt": "The European Securities and Markets Authority (ESMA) is urging consumers in the European Union to check whether their cryptocurrency provider is authorized under the Markets in Crypto-Assets (MiCA) regulation, the regulator said in a Tuesday (Dec. 15) press release. “From 1 July…",
-      "url": "https://www.pymnts.com/cryptocurrency/2026/esma-urges-european-union-consumers-pull-funds-from-unlicensed-crypto-platforms/",
-      "source": "PYMNTS",
-      "sourceUrl": "https://www.pymnts.com/feed/",
-      "via": "",
-      "language": "en",
-      "publishedAt": "2026-12-15T23:00:05.000Z",
-      "tier": 2,
-      "access": "open",
-      "editorial": {
-        "score": 72,
-        "cluster": "esma-alerta-cripto-mica",
-        "model": "claude-opus-5-5",
-        "at": "2026-12-16T01:11:28.352Z"
-      }
-    },
-    {
       "id": "f4c445337c238913ca05",
       "sourceId": "eba",
       "category": "pagos",
@@ -2170,6 +2107,38 @@
       "language": "en",
       "publishedAt": "2026-12-21T15:33:43.000Z",
       "tier": 1,
+      "access": "open"
+    },
+    {
+      "id": "96ad399d341a08ca5032",
+      "sourceId": "paymentsdive",
+      "category": "pagos",
+      "kind": "news",
+      "title": "FIS, PayPal make C-suite hires",
+      "excerpt": "The companies are among those that have changed up top executives as they wrap up the year and eye strategic goals for 2027.",
+      "url": "https://www.paymentsdive.com/news/fis-paypal-make-c-suite-hires/886459/",
+      "source": "Payments Dive",
+      "sourceUrl": "https://www.paymentsdive.com/feeds/news/",
+      "via": "",
+      "language": "en",
+      "publishedAt": "2026-12-21T16:12:00.000Z",
+      "tier": 2,
+      "access": "open"
+    },
+    {
+      "id": "7bca31a407f639d21f8a",
+      "sourceId": "paymentsdive",
+      "category": "pagos",
+      "kind": "news",
+      "title": "Klarna investor grabs more shares",
+      "excerpt": "A Danish billionaire’s investment fund purchased $128 million of the buy now, pay later company’s stock last week.",
+      "url": "https://www.paymentsdive.com/news/klarna-investor-grabs-more-shares/886437/",
+      "source": "Payments Dive",
+      "sourceUrl": "https://www.paymentsdive.com/feeds/news/",
+      "via": "",
+      "language": "en",
+      "publishedAt": "2026-12-21T15:51:00.000Z",
+      "tier": 2,
       "access": "open"
     },
     {
@@ -2217,6 +2186,50 @@
         "cluster": "amex-fiserv-alianza-ampliada",
         "model": "claude-opus-5-5",
         "at": "2026-12-18T18:54:54.467Z"
+      }
+    },
+    {
+      "id": "59159549d81b34142534",
+      "sourceId": "finextra",
+      "category": "pagos",
+      "kind": "news",
+      "title": "Ramp raises $3bn at $78bn valuation",
+      "excerpt": "",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLUUyTWxISmpGcEdSWURxNTFRMm1fcXJXTUh0bTZGRFhvZVZuZDNSQlJXOTczT1ZiR3RqMzR0YlZiMmE3UWYwVk1YWjZWTnlUMmhWS0R1WFU5ZzhDcXNkQWQ1V2hKdmFaNzZBTmswdlozcGpYN0FuUktLaWRMTjhqNExB?oc=5",
+      "source": "Finextra Research",
+      "sourceUrl": "https://www.finextra.com/",
+      "via": "Vía Google News",
+      "language": "en",
+      "publishedAt": "2026-12-16T16:04:00.000Z",
+      "tier": 2,
+      "access": "open",
+      "editorial": {
+        "score": 70,
+        "cluster": "ramp-ronda-valoracion",
+        "model": "claude-opus-5-5",
+        "at": "2026-12-16T21:44:11.509Z"
+      }
+    },
+    {
+      "id": "b6f5e27aa7bdb2fa3f24",
+      "sourceId": "paymentsdive",
+      "category": "pagos",
+      "kind": "news",
+      "title": "Klarna pays $16M in FTC case",
+      "excerpt": "The pay-later company agreed to settle Federal Trade Commission allegations that it didn’t provide promised consumer protections.",
+      "url": "https://www.paymentsdive.com/news/klarna-pays-16m-in-ftc-case/885989/",
+      "source": "Payments Dive",
+      "sourceUrl": "https://www.paymentsdive.com/feeds/news/",
+      "via": "",
+      "language": "en",
+      "publishedAt": "2026-12-16T13:20:00.000Z",
+      "tier": 2,
+      "access": "open",
+      "editorial": {
+        "score": 70,
+        "cluster": "klarna-ftc-acuerdo-multa",
+        "model": "claude-opus-5-5",
+        "at": "2026-12-16T21:44:11.509Z"
       }
     },
     {
@@ -2583,6 +2596,28 @@
       }
     },
     {
+      "id": "18c3a9db0b6ec6be50d1",
+      "sourceId": "pymnts",
+      "category": "pagos",
+      "kind": "news",
+      "title": "ESMA Urges EU Consumers to Pull Funds From Unlicensed Crypto Platforms",
+      "excerpt": "The European Securities and Markets Authority (ESMA) is urging consumers in the European Union to check whether their cryptocurrency provider is authorized under the Markets in Crypto-Assets (MiCA) regulation, the regulator said in a Tuesday (Dec. 15) press release. “From 1 July…",
+      "url": "https://www.pymnts.com/cryptocurrency/2026/esma-urges-european-union-consumers-pull-funds-from-unlicensed-crypto-platforms/",
+      "source": "PYMNTS",
+      "sourceUrl": "https://www.pymnts.com/feed/",
+      "via": "",
+      "language": "en",
+      "publishedAt": "2026-12-15T23:00:05.000Z",
+      "tier": 2,
+      "access": "open",
+      "editorial": {
+        "score": 72,
+        "cluster": "esma-alerta-cripto-mica",
+        "model": "claude-opus-5-5",
+        "at": "2026-12-16T01:11:28.352Z"
+      }
+    },
+    {
       "id": "2d3e0cebeeffeb6a53b1",
       "sourceId": "paymentsdive",
       "category": "pagos",
@@ -2604,35 +2639,6 @@
         "at": "2026-12-11T20:53:11.384Z"
       },
       "coverage": [
-        "Finextra Research"
-      ]
-    },
-    {
-      "id": "d188467a8a4f55e2e58c",
-      "sourceId": "pymnts",
-      "category": "pagos",
-      "kind": "news",
-      "title": "FDIC Clears Affirm to Build Its Own Bank",
-      "excerpt": "Buy now, pay later (BNPL) provider Affirm will soon have an Affirm Bank subsidiary that will take deposits and originate loans, the company said in a Thursday (Dec. 10) press release. Affirm will begin establishing Affirm Bank now that the Federal Deposit Insurance Corporation…",
-      "url": "https://www.pymnts.com/legal/bank-regulation/2026/fdic-clears-affirm-to-build-its-own-bank/",
-      "source": "PYMNTS",
-      "sourceUrl": "https://www.pymnts.com/feed/",
-      "via": "",
-      "language": "en",
-      "publishedAt": "2026-12-10T22:58:25.000Z",
-      "tier": 2,
-      "access": "open",
-      "editorial": {
-        "score": 72,
-        "cluster": "affirm-aprobacion-fdic-banco",
-        "model": "claude-opus-5-5",
-        "at": "2026-12-11T03:28:03.118Z"
-      },
-      "coverage": [
-        "American Banker",
-        "Payments Dive",
-        "Banking Dive",
-        "The Paypers",
         "Finextra Research"
       ]
     },
@@ -3435,7 +3441,7 @@
       "sourceUrl": "https://www.reuters.com/",
       "via": "Vía Google News",
       "language": "en",
-      "publishedAt": "2026-12-22T20:47:43.000Z",
+      "publishedAt": "2026-12-22T22:20:10.000Z",
       "tier": 1,
       "access": "mixed",
       "coverage": [
@@ -3454,7 +3460,7 @@
       "sourceUrl": "https://www.reuters.com/",
       "via": "Vía Google News",
       "language": "en",
-      "publishedAt": "2026-12-22T00:40:58.000Z",
+      "publishedAt": "2026-12-22T17:30:03.000Z",
       "tier": 1,
       "access": "mixed",
       "coverage": [
@@ -3640,6 +3646,22 @@
         "The Block",
         "The Paypers"
       ]
+    },
+    {
+      "id": "6d8d4b0ca0d56e505f80",
+      "sourceId": "coindesk",
+      "category": "cripto",
+      "kind": "news",
+      "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
+      "excerpt": "The SEC's overhaul could make it easier for onchain markets to compete with traditional platforms.",
+      "url": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "via": "",
+      "language": "en",
+      "publishedAt": "2026-12-21T20:34:32.000Z",
+      "tier": 2,
+      "access": "open"
     },
     {
       "id": "de2b338c465f856a19d7",
@@ -3841,28 +3863,6 @@
         "cluster": "bitcoin-rebote-amenaza-cuantica",
         "model": "claude-opus-5-5",
         "at": "2026-12-09T20:58:16.177Z"
-      }
-    },
-    {
-      "id": "98ab07b389c60f1f595b",
-      "sourceId": "cinco-dias-cripto",
-      "category": "cripto",
-      "kind": "news",
-      "title": "Renta 4 cierra uno de los dos ‘hedge funds’ españoles de criptomonedas",
-      "excerpt": "La gestora liquida su vehículo al quedarse por debajo del patrimonio mínimo. La firma asegura que el interés de los inversores ha virado hacia la compraventa directa de los activos digitales",
-      "url": "https://cincodias.elpais.com/criptoactivos/2026-12-16/renta-4-cierra-uno-de-los-dos-hedge-funds-espanoles-de-criptomonedas.html",
-      "source": "Cinco Días · Criptoactivos",
-      "sourceUrl": "https://feeds.elpais.com/mrss-s/list/ep/site/cincodias.elpais.com/section/criptoactivos",
-      "via": "",
-      "language": "es",
-      "publishedAt": "2026-12-16T07:59:32.000Z",
-      "tier": 1,
-      "access": "mixed",
-      "editorial": {
-        "score": 45,
-        "cluster": "renta-4-cierre-hedge-fund-cripto",
-        "model": "claude-opus-5-5",
-        "at": "2026-12-16T12:24:34.451Z"
       }
     },
     {
@@ -5051,22 +5051,6 @@
       }
     },
     {
-      "id": "29a592aa55c6b81b5c0c",
-      "sourceId": "la-republica",
-      "category": "latam",
-      "kind": "news",
-      "title": "Superfinanciera propone las nuevas tarifas máximas del Soat vigentes para 2027",
-      "excerpt": "Para los autos familiares de menos de 1.500 c.c. la tarifa máxima propuesta es de $302.800, mientras que para las motos de 100 a 200 c.c. asciende a $238.400",
-      "url": "https://www.larepublica.co/finanzas/superfinanciera-propone-las-nuevas-tarifas-maximas-del-soat-vigentes-para-2027-4551989",
-      "source": "La República (Colombia)",
-      "sourceUrl": "https://www.larepublica.co/rss/finanzas",
-      "via": "",
-      "language": "es",
-      "publishedAt": "2026-12-22T01:39:36.000Z",
-      "tier": 1,
-      "access": "mixed"
-    },
-    {
       "id": "ba97a3046fecde15949a",
       "sourceId": "bloomberg-negocios",
       "category": "latam",
@@ -5096,6 +5080,38 @@
       "language": "es",
       "publishedAt": "2026-12-22T16:17:30.000Z",
       "tier": 1,
+      "access": "open"
+    },
+    {
+      "id": "392ce68be39a0ae57ddd",
+      "sourceId": "iproup",
+      "category": "latam",
+      "kind": "news",
+      "title": "Bancos y billeteras lanzan descuentos de hasta 40% para las compras de Navidad",
+      "excerpt": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWElZRlNxZ18tdXRqUGEwV0ZLM3IxbTVvZFNES2FZSUhUVEo1V2FyM1EwYmlubG96R3p3SkIxYXRvVmFqV1lLenl3Q3pIbnZHd0pyZWhkT21LOVh6ZlhtZTFOSU8yX0VHR09EOWJWcEtlX1RkVWlrZ1RidGg5Zk5HUGtVdjZIY3gtZ01tNWwxTXhWajhYMXJXZVlvb3VEZ3JtTTU0TTMtOEVaR2dDUWdlNklORnIyZ9IBuwFBVV95cUxObXdIRTY1cXY3aTRRbjlERTdoZzNpUWg5T3dCUVl5b0w3T2ZrMFNlUFlsaTF2cVN4TzdzQ3AzYlNjRjU2b0thS0oxOHExMjdfUGVVODJKYVZMbTZxMF9CTnNpc0hFQ3A5dEZRU3dJLVpmb215d2M0WGgyaGF0dDU0YTB0bFhMc3FEVnZpVVdpTWJWZ1BRb0tsQldwbmZkeno2MDBPSnBMeFhZcG5DRnp2bzhDdWt2TV9fN1FV?oc=5",
+      "source": "iProUP",
+      "sourceUrl": "https://www.iproup.com/",
+      "via": "Vía Google News",
+      "language": "es",
+      "publishedAt": "2026-12-22T22:00:00.000Z",
+      "tier": 2,
+      "access": "open"
+    },
+    {
+      "id": "ae7f501bf6c6ab315718",
+      "sourceId": "iproup",
+      "category": "latam",
+      "kind": "news",
+      "title": "Brubank busca inversores y no descarta comprar otro banco para cercer",
+      "excerpt": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdUpwakR6cEFKWjNHR3c2ZVFBNzZwZzFhWnA3R2lJcjYyX3plMU92ZTdTal9oOXl2b1RqN01VcHFyaTRlVVdfRnk1dmgwQlVEWE9yVTFEalhjMGwtR3BXajJzUjdBb21Cd2V3OGVENGtiMXQ0UG1mcXphWjlIWS1TNG1Zd3FuWV83Y2NjcjdKU1ZETjJ2bmp0eWplX2tPZ05kNGJZbEo5bVUyVEHSAbABQVVfeXFMTnZzN1FuUFg4VWd5bWRJWkhXSWVCT1FzMVoyTlBONm85bm9TZGtRa3hWdDNJSVlyR283Ym9rXzA0SFhlTU9nNm5iOGFoZWlza1FvLVZPZHYxY0NUMWRVU0ZSRVd3YTJpbHgtSlNPbXBwNDUyelFKYkFyMjFmalo2b3pxZGNXdVBweVFhTEl3azk3OTBLdXU5TmVXU0NvY1U4dTk4cWpwaElVbFBjakNaUG8?oc=5",
+      "source": "iProUP",
+      "sourceUrl": "https://www.iproup.com/",
+      "via": "Vía Google News",
+      "language": "es",
+      "publishedAt": "2026-12-22T21:42:00.000Z",
+      "tier": 2,
       "access": "open"
     },
     {
@@ -5129,28 +5145,6 @@
       "publishedAt": "2026-12-22T14:28:15.000Z",
       "tier": 2,
       "access": "open"
-    },
-    {
-      "id": "f4a984a122bd9ad50eb1",
-      "sourceId": "iproup",
-      "category": "latam",
-      "kind": "news",
-      "title": "YPF lanza el QR interoperable: cómo competirá con MODO y Mercado Pago",
-      "excerpt": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQkp0TnpaWjExNnFsSXZ1cXFEYlhkaXhRMC15UDRxWWlXcGNfdW82a3VKaFBnVXlxMVMxTGdDQnBIakxZZnlzMzBxMHptck55UUg2LU9Tb0g4aVVDQUoxbE9vVUxUdWt6QjB3Nmw5VGNaRkNWNVZFcTF5eUJyaDE5NF9ZdTFfODhqakNWM21NX3hNNGlVNE52bkJKdzVXNWw1SEZDbzZBTFNYa3Bj0gGyAUFVX3lxTE1CWlVnc2swSmJiYWN3c1pMc3BRemg4b01yaWl5VVcyejNlbURzeHZaajdFZGF6akRzVWRJQlY4eTAwaWNlNWMxQ3pycEN4Wnp5aEwyVF9MT1lpWWlIaGRySENVWG5fTmFSdUxDTFRRZjQ5QnhSOWxsUmJIQjZCWEhTYWxJMU1GVWFoc29HMjJNNEItWWt6eUJ0bmlQNExlS3BjZ0dQeDRLZGxQLXhXWjB4dVE?oc=5",
-      "source": "iProUP",
-      "sourceUrl": "https://www.iproup.com/",
-      "via": "Vía Google News",
-      "language": "es",
-      "publishedAt": "2026-12-21T22:00:00.000Z",
-      "tier": 2,
-      "access": "open",
-      "endeavor": {
-        "company": "MercadoLibre.com",
-        "country": "Argentina",
-        "vertical": "Marketplaces",
-        "url": "https://endeavor.org/entrepreneur-companies/?_search=mercadolibre-com#mercadolibre-com"
-      }
     },
     {
       "id": "a4f889af63891d998d4e",
@@ -5444,6 +5438,22 @@
       ]
     },
     {
+      "id": "29a592aa55c6b81b5c0c",
+      "sourceId": "la-republica",
+      "category": "latam",
+      "kind": "news",
+      "title": "Superfinanciera propone las nuevas tarifas máximas del Soat vigentes para 2027",
+      "excerpt": "Para los autos familiares de menos de 1.500 c.c. la tarifa máxima propuesta es de $302.800, mientras que para las motos de 100 a 200 c.c. asciende a $238.400",
+      "url": "https://www.larepublica.co/finanzas/superfinanciera-propone-las-nuevas-tarifas-maximas-del-soat-vigentes-para-2027-4551989",
+      "source": "La República (Colombia)",
+      "sourceUrl": "https://www.larepublica.co/rss/finanzas",
+      "via": "",
+      "language": "es",
+      "publishedAt": "2026-12-22T01:39:36.000Z",
+      "tier": 1,
+      "access": "mixed"
+    },
+    {
       "id": "2559961148b612dfadfb",
       "sourceId": "la-republica",
       "category": "latam",
@@ -5599,28 +5609,6 @@
         "cluster": "bancos-colombia-utilidades-octubre",
         "model": "claude-opus-5-5",
         "at": "2026-12-18T00:36:26.522Z"
-      }
-    },
-    {
-      "id": "939bf595b309f6f72067",
-      "sourceId": "latamlist",
-      "category": "latam",
-      "kind": "news",
-      "title": "Allugg secures $5.3M FIDC",
-      "excerpt": "Brazilian technology equipment rental startup Allugg secured $5.3M from Polo Capital through a credit receivables investment fund (FIDC).…",
-      "url": "https://latamlist.com/allugg-secures-5-3m-fidc-2/",
-      "source": "LatamList",
-      "sourceUrl": "https://latamlist.com/feed/",
-      "via": "",
-      "language": "en",
-      "publishedAt": "2026-12-17T16:49:02.000Z",
-      "tier": 2,
-      "access": "open",
-      "editorial": {
-        "score": 45,
-        "cluster": "allugg-fidc-polo-capital",
-        "model": "claude-opus-5-5",
-        "at": "2026-12-18T18:54:54.467Z"
       }
     },
     {
@@ -6788,6 +6776,22 @@
       "access": "open"
     },
     {
+      "id": "e75a7ded9518793422d4",
+      "sourceId": "primicias",
+      "category": "regulacion",
+      "kind": "news",
+      "title": "Código Monetario: Estos son los cambios que establece la reforma sobre los consumos no autorizados con tarjetas",
+      "excerpt": "La reforma al Código Monetario establece que si en 30 días la entidad financiera no resuelve un reclamo por un consumo no autorizado, se entenderá que lo acepta y deberá devolver el dinero al cliente.",
+      "url": "https://www.primicias.ec/economia/codigo-monetario-cambios-reforma-consumos-tarjetas-credito-debito-140067/",
+      "source": "Primicias",
+      "sourceUrl": "https://www.primicias.ec/rss/economia.xml",
+      "via": "",
+      "language": "es",
+      "publishedAt": "2026-12-22T21:32:32.000Z",
+      "tier": 1,
+      "access": "open"
+    },
+    {
       "id": "6345e47b448cee6a5498",
       "sourceId": "bce-publicaciones",
       "category": "regulacion",
@@ -6871,28 +6875,6 @@
         "cluster": "cosede-cobertura-seguro-seguros-privados",
         "model": "claude-opus-5-5",
         "at": "2026-12-17T16:34:33.767Z"
-      }
-    },
-    {
-      "id": "152f3045c4471eb66130",
-      "sourceId": "reguladores-prensa",
-      "category": "regulacion",
-      "kind": "news",
-      "title": "Tribunal establece fecha para audiencia preparatoria de juicio del caso La Reina: principal de la UAFE deberá presentarse para formalizar acusación particular",
-      "excerpt": "",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxONzVkaEVFMjFCTzZNNTRqbndGMXZGcmJrY0d1ZGlRd0VqVk5IVHhtQUxmVlNfZTlzcGFJNkRwTzdMXzg2cnVNcy1KWXZlZjI5VVRpX1M1bUltTTBuWWhyS2p5akw5bWZ5V25ZcnlDaVFtY2lqNWtCVFl3WldNY0tOeXRmS3dHemN3cEE5Y0hNeVVsLURxUGNSOWRjQlpTR0p1R2UxdGpQcGxCUWhOY1BuMXRfMVhJaXZRRTZUSkcxTjNrRzA1S0g3SnVIQ0lHRlNCSzcyZ2hLaGRfc1FkV3Zlbkc0Z1VybGpfZGRJNXkwZEFRN09UWE1LWFprcnhjVTVsSElLSzQtSjBJcXZEZGJjVDJwbnBqdlZDVDdIQkhmZ2pPc2VzdHAtMWZwNTc0X1N5RU800gHHAkFVX3lxTE1iUkNLbjJvYXd2Q2c0MFczY2c3QUNOVlhucnFpckJvT3hjTlIta1E1WmFRbWhNSmtZZWJEYkpKVnJjYkdLTEtvYlVTMENRS29mcUZkZnQzNkI1VU1sN05oNjRIMWVFdUpmN3F0VHNRc2Q0eTFGTDZ3VERnTkdCMFlvbFlhNGdNRHNlVXJFUHM1OElaUFN5VzJsY1V0MHltd2h0WXZfUE4taVplY0tUNXg4bHZrTlp3MGtoMmxTNFQ5TWN2UVdoX0IxMW9qZ2xvZm5QTzdNOWdfd2R2bTZOMXlSNk9VdEJxTUYzTVhvNDlXd2k4ZlRVbmE4WDVHcWdYdlVIaWtYYm1BYmtTTnFBUVJXY0JiMTdQaWtIcnhZSHZkN1lNZ2otU3p2VWtJOVctUjRqZWdTUDRDX2tsYTh6eVpwSktqS2JLNA?oc=5",
-      "source": "El Universo",
-      "sourceUrl": "https://www.eluniverso.com/",
-      "via": "Vía Google News",
-      "language": "es",
-      "publishedAt": "2026-12-15T22:33:00.000Z",
-      "tier": 1,
-      "access": "mixed",
-      "editorial": {
-        "score": 50,
-        "cluster": "uafe-caso-la-reina-audiencia",
-        "model": "claude-opus-5-5",
-        "at": "2026-12-16T12:24:34.451Z"
       }
     },
     {
@@ -7008,6 +6990,7 @@
       "publishedAt": "2026-12-10T15:27:27.000Z",
       "tier": 1,
       "access": "open",
+      "stale": true,
       "editorial": {
         "score": 70,
         "cluster": "uafe-evaluacion-nacional-riesgos",
@@ -7085,6 +7068,28 @@
       }
     },
     {
+      "id": "152f3045c4471eb66130",
+      "sourceId": "reguladores-prensa",
+      "category": "regulacion",
+      "kind": "news",
+      "title": "Tribunal establece fecha para audiencia preparatoria de juicio del caso La Reina: principal de la UAFE deberá presentarse para formalizar acusación particular",
+      "excerpt": "",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxONzVkaEVFMjFCTzZNNTRqbndGMXZGcmJrY0d1ZGlRd0VqVk5IVHhtQUxmVlNfZTlzcGFJNkRwTzdMXzg2cnVNcy1KWXZlZjI5VVRpX1M1bUltTTBuWWhyS2p5akw5bWZ5V25ZcnlDaVFtY2lqNWtCVFl3WldNY0tOeXRmS3dHemN3cEE5Y0hNeVVsLURxUGNSOWRjQlpTR0p1R2UxdGpQcGxCUWhOY1BuMXRfMVhJaXZRRTZUSkcxTjNrRzA1S0g3SnVIQ0lHRlNCSzcyZ2hLaGRfc1FkV3Zlbkc0Z1VybGpfZGRJNXkwZEFRN09UWE1LWFprcnhjVTVsSElLSzQtSjBJcXZEZGJjVDJwbnBqdlZDVDdIQkhmZ2pPc2VzdHAtMWZwNTc0X1N5RU800gHHAkFVX3lxTE1iUkNLbjJvYXd2Q2c0MFczY2c3QUNOVlhucnFpckJvT3hjTlIta1E1WmFRbWhNSmtZZWJEYkpKVnJjYkdLTEtvYlVTMENRS29mcUZkZnQzNkI1VU1sN05oNjRIMWVFdUpmN3F0VHNRc2Q0eTFGTDZ3VERnTkdCMFlvbFlhNGdNRHNlVXJFUHM1OElaUFN5VzJsY1V0MHltd2h0WXZfUE4taVplY0tUNXg4bHZrTlp3MGtoMmxTNFQ5TWN2UVdoX0IxMW9qZ2xvZm5QTzdNOWdfd2R2bTZOMXlSNk9VdEJxTUYzTVhvNDlXd2k4ZlRVbmE4WDVHcWdYdlVIaWtYYm1BYmtTTnFBUVJXY0JiMTdQaWtIcnhZSHZkN1lNZ2otU3p2VWtJOVctUjRqZWdTUDRDX2tsYTh6eVpwSktqS2JLNA?oc=5",
+      "source": "El Universo",
+      "sourceUrl": "https://www.eluniverso.com/",
+      "via": "Vía Google News",
+      "language": "es",
+      "publishedAt": "2026-12-15T22:33:00.000Z",
+      "tier": 1,
+      "access": "mixed",
+      "editorial": {
+        "score": 50,
+        "cluster": "uafe-caso-la-reina-audiencia",
+        "model": "claude-opus-5-5",
+        "at": "2026-12-16T12:24:34.451Z"
+      }
+    },
+    {
       "id": "a1ce6ada1ba720a4c7e3",
       "sourceId": "reguladores-prensa",
       "category": "regulacion",
@@ -7131,6 +7136,7 @@
       "publishedAt": "2026-12-15T15:26:21.000Z",
       "tier": 1,
       "access": "open",
+      "stale": true,
       "editorial": {
         "score": 40,
         "cluster": "uafe-israel-cooperacion-lavado",
@@ -7654,6 +7660,7 @@
       "publishedAt": "2026-11-26T20:27:36.000Z",
       "tier": 1,
       "access": "open",
+      "stale": true,
       "editorial": {
         "score": 30,
         "cluster": "uafe-fedecamaras-prevencion-lavado",
@@ -7775,6 +7782,28 @@
       }
     },
     {
+      "id": "75a4ad023878e584c710",
+      "sourceId": "endeavor-prensa",
+      "category": "endeavor",
+      "kind": "news",
+      "title": "Mercado Libre va contra Kavak por un negocio de u$s28.000 millones",
+      "excerpt": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNajQ4Y2ZHRnV6QXFBRFZzaFpfbmRqRlE4dFhQYjg3WklmdktOclNXNmhrV1NTNGFodzdETGN4cXVsUEp2akxOVzRGdndCc1pLYU1SS05VX1AyX045VjNFa2NmNE91Vm4ySkxoSlV0ZFVvem42OURRcGlYVmJlQXp2aUttSlN2VlY4WTF1NDNQOEY0eFBBcU9pTlhlLTFINHc1TXlnd2lGSUV5OGtENGfSAbMBQVVfeXFMTzcybS1NbEZ1LXlqNUJTNzFBcTA0X01nay1UaURWS3FhcC1CaG9TeDV1UVBTa09tUTIwV284X1lrVmlwYUdndWREWjUyODI5Q2tEUzZaUXJCTThPZnp4di04cGFXdS1SNUp0cDJCM0U4TUdvUDFKRVo0WVhVU29NZ3ZXT0ZsS3VjZFZSZFdJb05iN2ZsbG5nQ0tCWDYwRTdFMVZPUmxSUHJsWDByQjVfalUyZ28?oc=5",
+      "source": "iProfesional",
+      "sourceUrl": "https://www.iprofesional.com/",
+      "via": "Vía Google News",
+      "language": "es",
+      "publishedAt": "2026-12-22T03:07:04.000Z",
+      "tier": 2,
+      "access": "mixed",
+      "endeavor": {
+        "company": "MercadoLibre.com",
+        "country": "Argentina",
+        "vertical": "Marketplaces",
+        "url": "https://endeavor.org/entrepreneur-companies/?_search=mercadolibre-com#mercadolibre-com"
+      }
+    },
+    {
       "id": "dea4c0618f83b6b7ef4b",
       "sourceId": "endeavor-prensa",
       "category": "endeavor",
@@ -7863,90 +7892,6 @@
       }
     },
     {
-      "id": "e3239c5c3b3fb628e0b9",
-      "sourceId": "endeavor-prensa",
-      "category": "endeavor",
-      "kind": "news",
-      "title": "Demandan a Mercado Libre para que explique qué datos usa para otorgar créditos y fijar las tasas",
-      "excerpt": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTlZKcUpNRFBhWnJZLWl2ZERaY1E5LUFEekFlQ0p1c1NQd3ZTTWdhTk9xQkpFRXNhUjBxb1pRT1pzc3Bka2hnVGVHMk13OV8yZlpXY0xhXzMweWNqYU5MOUczdWRrRXA2anlySFRQTVh4TW9IRVl6OWRIcGFRRWlGN1ZyY3MtNURzb0ZOVjRScUFOSU0yVHpPVjJ4MTV5MDZlT0tiNzRyRWJyUHZhRC02eG40eElhTm4tYk5OZ3dxNA?oc=5",
-      "source": "Clarin.com",
-      "sourceUrl": "https://www.clarin.com/",
-      "via": "Vía Google News",
-      "language": "es",
-      "publishedAt": "2026-12-17T08:45:20.000Z",
-      "tier": 2,
-      "access": "mixed",
-      "editorial": {
-        "score": 66,
-        "cluster": "mercado-libre-demanda-datos-creditos",
-        "model": "claude-opus-5-5",
-        "at": "2026-12-17T16:34:33.767Z"
-      },
-      "endeavor": {
-        "company": "MercadoLibre.com",
-        "country": "Argentina",
-        "vertical": "Marketplaces",
-        "url": "https://endeavor.org/entrepreneur-companies/?_search=mercadolibre-com#mercadolibre-com"
-      }
-    },
-    {
-      "id": "4e34ed488380c82da4ee",
-      "sourceId": "endeavor-prensa",
-      "category": "endeavor",
-      "kind": "news",
-      "title": "Global66: “El primer año tendremos 25,000 clientes transaccionando en la bolsa de Nueva York”",
-      "excerpt": "",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaFl4SXgyemhXOXNXWGI1RnVnZ3FYZl9hdmduN2NSd0VVLU41UFE1d3g5Sk5UTlNvZ3pFMzRTLVJDVHU5T0pULUdpam1sMUVuSEQ3UmE0Xy1hTGxQU1B4OElHdnNZdWE4UlU4UGU4dmNlSXRicGk3V2tNdkR3bjRJMjBwOW5PVk5wc0dFQnpKamRtQkI2TDllbm1IbVVwTUl6OHdvcEJ4dlUxN0E2SlI1d0xjR2pHcmlLaHBHd0Yya2JZSDhucXYzbmJyYzRsdUJiWTNOV09CZVRIS1ZMZVdhQ2JncnZFajZveUE?oc=5",
-      "source": "Semana Económica",
-      "sourceUrl": "https://semanaeconomica.com/",
-      "via": "Vía Google News",
-      "language": "es",
-      "publishedAt": "2026-12-17T23:39:34.000Z",
-      "tier": 2,
-      "access": "mixed",
-      "editorial": {
-        "score": 62,
-        "cluster": "global66-acciones-nueva-york",
-        "model": "claude-opus-5-5",
-        "at": "2026-12-18T13:52:29.233Z"
-      },
-      "endeavor": {
-        "company": "Global66",
-        "country": "Chile",
-        "vertical": "Fintech",
-        "url": "https://endeavor.org/entrepreneur-companies/?_search=global66#global66"
-      }
-    },
-    {
-      "id": "31fff6ba9362de5aecd4",
-      "sourceId": "endeavor-prensa",
-      "category": "endeavor",
-      "kind": "news",
-      "title": "Bitso cerrará cuentas si reciben o envían criptomonedas vinculadas a MEXC",
-      "excerpt": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbGlrOHQ0M1lMamFMNVkxZ1lrNU1UaTQ0V2JyTFZ0YkFCTkVkSTRjU2RPMWV6eHN4TzVjS3gwcndpNEUtWnNNLUoyY2dOWV9zTHJyQW9nOHlaZ2JrMFByTzhGV3dvcl9nTmhTOWRCS1lrbkUyN281MDJYTGdPTzV3SU9OV0oxZHJ6d2xqelNMVlEzd2ZRaWJOeWx3?oc=5",
-      "source": "CriptoNoticias",
-      "sourceUrl": "https://www.criptonoticias.com/",
-      "via": "Vía Google News",
-      "language": "es",
-      "publishedAt": "2026-12-16T19:03:28.000Z",
-      "tier": 2,
-      "access": "mixed",
-      "editorial": {
-        "score": 62,
-        "cluster": "bitso-cierre-cuentas-mexc",
-        "model": "claude-opus-5-5",
-        "at": "2026-12-16T21:44:11.509Z"
-      },
-      "endeavor": {
-        "company": "Bitso",
-        "country": "México",
-        "vertical": "Fintech",
-        "url": "https://endeavor.org/entrepreneur-companies/?_search=bitso#bitso"
-      }
-    },
-    {
       "id": "f0a807273072ce2eb95b",
       "sourceId": "endeavor-prensa",
       "category": "endeavor",
@@ -7958,7 +7903,7 @@
       "sourceUrl": "https://forbes.co/",
       "via": "Vía Google News",
       "language": "es",
-      "publishedAt": "2026-12-21T18:56:21.000Z",
+      "publishedAt": "2026-12-21T19:47:58.000Z",
       "tier": 2,
       "access": "mixed",
       "endeavor": {
@@ -8006,6 +7951,28 @@
       "via": "Vía Google News",
       "language": "es",
       "publishedAt": "2026-12-20T22:58:47.000Z",
+      "tier": 2,
+      "access": "mixed",
+      "endeavor": {
+        "company": "MercadoLibre.com",
+        "country": "Argentina",
+        "vertical": "Marketplaces",
+        "url": "https://endeavor.org/entrepreneur-companies/?_search=mercadolibre-com#mercadolibre-com"
+      }
+    },
+    {
+      "id": "0f04a41bdd6ffb90c363",
+      "sourceId": "endeavor-prensa",
+      "category": "endeavor",
+      "kind": "news",
+      "title": "Nu, Revolut, Plata, Ualá, Klar y Mercado Pago se pelean por los ahorros de los mexicanos. ¿Quién paga más al cierre de 2026?",
+      "excerpt": "",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQc3hFQ3hSVFA1MmNBMWE1MXA5QzB5RmhlSFZGV0I4bi1lM0tQU3ZBanIwbEJzblNBeExNWkxpbEFfX0FNMEh1UGMxV00xZTBBYWZVMVJaWGdVZHh4TDk1N3pTaHlzSDcxeEdpOEh4bmN5RndWZ1QtazFIejZfcjVhQloyNlFyd2lTMUtmOUhXOXBGTmxscGNUcUtNUmFxX3g3UWVCR1d3SjhBZVhjZHh3MjJuM3c1dUJtaXA2WUd4MjBpbF84TlFKeExuN3ExZ9IB0wFBVV95cUxNRjJIZGZFWjJtdkFaaXhtTk56YUFHdEtndV9KTUFnMGZnWGxlRDdWdlhRVnROcjRuWmRucEV4ZVF5T1FMakNub1pneXlycjFld3NhdlhscXpwY3p4eVhOSHV5NlJjRFFsLWlPVTcxb2ZRU1FGQnpxcnRlNzZ3NzNUbWlJQVhsLXFZbHBOZkJpZUVRd21QUHVHdXVnS3VJMlNUc2RLZzRSaUlRSFFFQXEwM1pZNW5oeHFaQlo4VDlmLXBYUFZDajFpSHU0bVk2NjhpUGFR?oc=5",
+      "source": "Xataka México",
+      "sourceUrl": "https://www.xataka.com.mx/",
+      "via": "Vía Google News",
+      "language": "es",
+      "publishedAt": "2026-12-20T19:03:08.000Z",
       "tier": 2,
       "access": "mixed",
       "endeavor": {
@@ -8101,6 +8068,62 @@
         "country": "Brasil",
         "vertical": "Fintech",
         "url": "https://endeavor.org/entrepreneur-companies/?_search=ebanx#ebanx"
+      }
+    },
+    {
+      "id": "4e34ed488380c82da4ee",
+      "sourceId": "endeavor-prensa",
+      "category": "endeavor",
+      "kind": "news",
+      "title": "Global66: “El primer año tendremos 25,000 clientes transaccionando en la bolsa de Nueva York”",
+      "excerpt": "",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaFl4SXgyemhXOXNXWGI1RnVnZ3FYZl9hdmduN2NSd0VVLU41UFE1d3g5Sk5UTlNvZ3pFMzRTLVJDVHU5T0pULUdpam1sMUVuSEQ3UmE0Xy1hTGxQU1B4OElHdnNZdWE4UlU4UGU4dmNlSXRicGk3V2tNdkR3bjRJMjBwOW5PVk5wc0dFQnpKamRtQkI2TDllbm1IbVVwTUl6OHdvcEJ4dlUxN0E2SlI1d0xjR2pHcmlLaHBHd0Yya2JZSDhucXYzbmJyYzRsdUJiWTNOV09CZVRIS1ZMZVdhQ2JncnZFajZveUE?oc=5",
+      "source": "Semana Económica",
+      "sourceUrl": "https://semanaeconomica.com/",
+      "via": "Vía Google News",
+      "language": "es",
+      "publishedAt": "2026-12-17T23:39:34.000Z",
+      "tier": 2,
+      "access": "mixed",
+      "editorial": {
+        "score": 62,
+        "cluster": "global66-acciones-nueva-york",
+        "model": "claude-opus-5-5",
+        "at": "2026-12-18T13:52:29.233Z"
+      },
+      "endeavor": {
+        "company": "Global66",
+        "country": "Chile",
+        "vertical": "Fintech",
+        "url": "https://endeavor.org/entrepreneur-companies/?_search=global66#global66"
+      }
+    },
+    {
+      "id": "31fff6ba9362de5aecd4",
+      "sourceId": "endeavor-prensa",
+      "category": "endeavor",
+      "kind": "news",
+      "title": "Bitso cerrará cuentas si reciben o envían criptomonedas vinculadas a MEXC",
+      "excerpt": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbGlrOHQ0M1lMamFMNVkxZ1lrNU1UaTQ0V2JyTFZ0YkFCTkVkSTRjU2RPMWV6eHN4TzVjS3gwcndpNEUtWnNNLUoyY2dOWV9zTHJyQW9nOHlaZ2JrMFByTzhGV3dvcl9nTmhTOWRCS1lrbkUyN281MDJYTGdPTzV3SU9OV0oxZHJ6d2xqelNMVlEzd2ZRaWJOeWx3?oc=5",
+      "source": "CriptoNoticias",
+      "sourceUrl": "https://www.criptonoticias.com/",
+      "via": "Vía Google News",
+      "language": "es",
+      "publishedAt": "2026-12-16T19:03:28.000Z",
+      "tier": 2,
+      "access": "mixed",
+      "editorial": {
+        "score": 62,
+        "cluster": "bitso-cierre-cuentas-mexc",
+        "model": "claude-opus-5-5",
+        "at": "2026-12-16T21:44:11.509Z"
+      },
+      "endeavor": {
+        "company": "Bitso",
+        "country": "México",
+        "vertical": "Fintech",
+        "url": "https://endeavor.org/entrepreneur-companies/?_search=bitso#bitso"
       }
     },
     {
@@ -9163,6 +9186,185 @@
       }
     },
     {
+      "id": "416d837af3a94ae9ab4a",
+      "sourceId": "endeavor-prensa",
+      "category": "endeavor",
+      "kind": "news",
+      "title": "Clip ya acepta pagos con Discover en México",
+      "excerpt": "",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEV3dzNWtwVVFjVHFDbFNHa19HdUZvSXFyU0xVZWhwTkRLNTFPczZQNENCVElWa0QybUh0dy1CYWpTYnZJdDR6Y254VVJNSm1nV0F5VWUySjlpT1NzeUFLZGdMUEw?oc=5",
+      "source": "DPL News",
+      "sourceUrl": "https://dplnews.com/",
+      "via": "Vía Google News",
+      "language": "es",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "tier": 2,
+      "access": "mixed",
+      "endeavor": {
+        "company": "Clip",
+        "country": "México",
+        "vertical": "Fintech",
+        "url": "https://endeavor.org/entrepreneur-companies/?_search=clip#clip"
+      }
+    },
+    {
+      "id": "e94609fcf833407dea00",
+      "sourceId": "endeavor-prensa",
+      "category": "endeavor",
+      "kind": "news",
+      "title": "Así Global66 se convirtió en la banca de los ciudadanos sin fronteras",
+      "excerpt": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORXlqbXFtZVY3SDdydzhsOVZQY2hoSmdINkdWdERGWXhaenFiQnZzMEVmTVh3SEZoR2FJY2RpU0VNZi1QQzd6UkhBeWVkNndwU3BlLWg2M2pOQnlzTWxhWnp1cndWVXFpWWFQRFVOdXdoUUlDNVNaTHo1akRESi1jWHRqOGRBbTlVTTRQZTJ3a2RtTTQ2ZHNaa3JqUnRRVFV1cXJXZllBYWhPbG82bGZrMTMxQQ?oc=5",
+      "source": "Forbes Colombia",
+      "sourceUrl": "https://forbes.co/",
+      "via": "Vía Google News",
+      "language": "es",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "tier": 2,
+      "access": "mixed",
+      "endeavor": {
+        "company": "Global66",
+        "country": "Chile",
+        "vertical": "Fintech",
+        "url": "https://endeavor.org/entrepreneur-companies/?_search=global66#global66"
+      }
+    },
+    {
+      "id": "976c83964bcce987705a",
+      "sourceId": "endeavor-prensa",
+      "category": "endeavor",
+      "kind": "news",
+      "title": "Kavak, Bitso y Banco Plata: las 15 startups mexicanas que destacan en tecnología",
+      "excerpt": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZkNManRXNlpmWDRRUFBlRC1WdldnbVJfa1FDVjdONTJ0em9JMTc4a2tPWEZFNnFsNDB2T3JHaFFiQ3p4VkJsX0JwV2xCUkFpYll1NGdQbVZ5OFBqandlMExGNVlaMW92TnZ1QTlEOVNMQmdvcm9tUDI0aDdKSEFzckl5cG1sdGRwZHl0YnpPTlpyLWhDWDJPSXFMUWZZYkxnYUlvYmFGWXctZw?oc=5",
+      "source": "EL CEO",
+      "sourceUrl": "https://elceo.com/",
+      "via": "Vía Google News",
+      "language": "es",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "tier": 2,
+      "access": "mixed",
+      "endeavor": {
+        "company": "Bitso",
+        "country": "México",
+        "vertical": "Fintech",
+        "url": "https://endeavor.org/entrepreneur-companies/?_search=bitso#bitso"
+      }
+    },
+    {
+      "id": "7802ebfbf1b25023d3e7",
+      "sourceId": "endeavor-prensa",
+      "category": "endeavor",
+      "kind": "news",
+      "title": "Pix Payment Volume Doubled on Black Friday, EBANX Data Shows",
+      "excerpt": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNckNVeUxkUVdqX2NkSmVDQkg1Y2FibUhobXFnWXFod3RpSHZIamlQR0RqOEY0UjJMRG1teWg2MUlvM3BVSVlyZFlMSDgzcy1vcnUyYWRKRk5lTWJsbmVKVkZhNUJFZFJDQkhlNFpKWGpPcGpwT2dlVUJKZXNUdE5LWUxZVG1ac0pjT09RZmMyMU9lTlFYN3hwSS13TWQ5aTR1TXNUV0pJOGg?oc=5",
+      "source": "PYMNTS.com",
+      "sourceUrl": "https://www.pymnts.com/",
+      "via": "Vía Google News",
+      "language": "en",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "tier": 2,
+      "access": "mixed",
+      "endeavor": {
+        "company": "Ebanx",
+        "country": "Brasil",
+        "vertical": "Fintech",
+        "url": "https://endeavor.org/entrepreneur-companies/?_search=ebanx#ebanx"
+      }
+    },
+    {
+      "id": "0bc4ec7627a9c7977758",
+      "sourceId": "endeavor-prensa",
+      "category": "endeavor",
+      "kind": "news",
+      "title": "Ualá: empresa, SIPRES, CAT y costos publicados",
+      "excerpt": "",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XQVZNRHI2dkgwb0dVMWNrTzJXZGx6NVp1a2VWTHdnZVFqTnZoSlljTlpvSnIyZ2x4aXdEYlZsdURJcnhqT2ZJS216ZTBIQTRNT0NCcnFFZm5MOGdCUHI2MTNnWk1fenVxMno4UTRVUHBpb2xydHVzT29QWFN4Zw?oc=5",
+      "source": "El Universal",
+      "sourceUrl": "https://www.eluniversal.com.mx/",
+      "via": "Vía Google News",
+      "language": "es",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "tier": 2,
+      "access": "mixed",
+      "endeavor": {
+        "company": "Ualá",
+        "country": "Argentina",
+        "vertical": "Fintech",
+        "url": "https://endeavor.org/entrepreneur-companies/?_search=uala#uala"
+      }
+    },
+    {
+      "id": "971e7eb42d94094d54b5",
+      "sourceId": "endeavor-prensa",
+      "category": "endeavor",
+      "kind": "news",
+      "title": "Black Friday 2026: órdenes en Rappi se dispararon 46% y estas son las cinco claves para comprar sin pagar de más",
+      "excerpt": "",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM0EtNnk5UHQ0eDJrbk9haDJOWTI2NHdtNlZZUExsb1pNXzZTaUFrU1J5d2ppN3V4aDd3dHhEeEVITG5DSVpwVkwtYzZ5bGxRNHlwYUhHdVVBdTNKN1Fid3g2UVlRTlVfS1R6dFk4Y1NpSHhQUXYtV1NSVllvRWh5OXhtdnFoUkJHTVFsd2dCOVhHVmVGTFg5Y29WVllEdzFBcVNkbnZLdkcxeG9GNTNLVGVOVXVrZzB1SGN0Q1RXTGQ1bWZDaHM4QmxrXzNGVDIyNmhJV3BfekpxUkR3YUgzdnQyWmk1T0XSAewBQVVfeXFMT2dYY0dwTlFwSVJXM0hFdXp1TWlleGhiZGtnT1MzQzFHVWRfNFJKNm5sV19Tdy1WT3lodEVjR0haV3lPZmNRZFItSlNLeWVhX1pnZkduVF9ZNHVlOEdSQ2p5NzJveFZBSWRWVjJxWmd5THNselF6aTFOUFZFMncxMDZRZ1EwUTNCbkFpQWgwSUJqdkstV01heUlmUmVUeEdKSjl3eXhxUXdoOU1Jb3VRQ2lFTjlVaUVWTWFVSi1DdTlCMEZ1eF9Bb2l3b2ExLXVNLVc3Z0xXOEhTeWNCeXpyR21lLXkxZm0waU16LVE?oc=5",
+      "source": "Portafolio.co",
+      "sourceUrl": "https://www.portafolio.co/",
+      "via": "Vía Google News",
+      "language": "es",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "tier": 2,
+      "access": "mixed",
+      "coverage": [
+        "LaRepublica.co"
+      ],
+      "endeavor": {
+        "company": "Rappi",
+        "country": "Colombia",
+        "vertical": "Comercio",
+        "url": "https://endeavor.org/entrepreneur-companies/?_search=rappi#rappi"
+      }
+    },
+    {
+      "id": "b7626ec24d3df4de2108",
+      "sourceId": "endeavor-prensa",
+      "category": "endeavor",
+      "kind": "news",
+      "title": "Uber, Rappi Face Fresh Tax Squeeze After Mexico Gig-Labor Reform",
+      "excerpt": "",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbVFFdllvN090UVRJejRSZEJQY1p1UVBHMWRNZGszREc4S2NCSnIzVmQ2TklYZmlQY1hzN3owdEZjNlJHT010emJic01VRFIwVDhaeHdkVk9nWTVpeFktcjcyb1FCbnY5QmR5YzUxUTIyZXRBUlhYSHhwZlFDUUQ4dTc4cklUQy12cVcza0hEV2xOY2stVzNSMmxrR2Zvc2xTdWhlWVVTckJmbVRQYUpMR0JvNzc?oc=5",
+      "source": "Bloomberg.com",
+      "sourceUrl": "https://www.bloomberg.com/",
+      "via": "Vía Google News",
+      "language": "en",
+      "publishedAt": "2026-11-25T08:00:00.000Z",
+      "tier": 2,
+      "access": "mixed",
+      "endeavor": {
+        "company": "Rappi",
+        "country": "Colombia",
+        "vertical": "Comercio",
+        "url": "https://endeavor.org/entrepreneur-companies/?_search=rappi#rappi"
+      }
+    },
+    {
+      "id": "8307f0b8ef248e63a432",
+      "sourceId": "endeavor-prensa",
+      "category": "endeavor",
+      "kind": "news",
+      "title": "Compras de clientes de Global66 en Black Friday llegarían a US$7,2 millones en 2026",
+      "excerpt": "",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMVdtMjNwN2J0UVhQZmpXallUMEthYjk2VmNyWllKeFUtM3JoYzdiWTJoUHFsOWJESW1BVkprRE1WcF9JTk9QY3NuanB0anB1cm1FZG5nWlUwV2hNX3NEY1lNR183ckVRV3FTa1FjQW1PdjN1Tm5ZTE9IVWRnUWlISTRxcnY5c2pibWdmM1k5U0JydDJueVl6RUxVdW9uOUNQcGg5Rm5Od0Q0cV9CeVVWTDVaMzZVYnRuVmdrakRrY1BvQndUZ1HSAcYBQVVfeXFMTVIzX3FsbW92MDZUY3k2b3NpTExCLXZiT3RDVGd2NE1UNEl3S1BTb2tqbGFndllqWEhqQU01Z3BVbDNwOFZKN3N2aUw4QUI2bVZvaGZ0SXBRTVdoTEhFTlR0N1JlTkE1b21WVUtHdE96a1hSOFVpUE5zVzRpLWhLQnAwM0tHTWxmaDdkWWNaM054TnhKeGhBaHhLNVhSTC0yd1AwblFNMHhfR3VrWUdaS2ZDRkdqU0xRc2dlYUFDYW1RRmRxSlVB?oc=5",
+      "source": "LaRepublica.co",
+      "sourceUrl": "https://www.larepublica.co/",
+      "via": "Vía Google News",
+      "language": "es",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "tier": 2,
+      "access": "mixed",
+      "endeavor": {
+        "company": "Global66",
+        "country": "Chile",
+        "vertical": "Fintech",
+        "url": "https://endeavor.org/entrepreneur-companies/?_search=global66#global66"
+      }
+    },
+    {
       "id": "8b49e92f5a1cb368f4bc",
       "sourceId": "endeavor-prensa",
       "category": "endeavor",
@@ -9286,72 +9488,6 @@
       }
     },
     {
-      "id": "416d837af3a94ae9ab4a",
-      "sourceId": "endeavor-prensa",
-      "category": "endeavor",
-      "kind": "news",
-      "title": "Clip ya acepta pagos con Discover en México",
-      "excerpt": "",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEV3dzNWtwVVFjVHFDbFNHa19HdUZvSXFyU0xVZWhwTkRLNTFPczZQNENCVElWa0QybUh0dy1CYWpTYnZJdDR6Y254VVJNSm1nV0F5VWUySjlpT1NzeUFLZGdMUEw?oc=5",
-      "source": "DPL News",
-      "sourceUrl": "https://dplnews.com/",
-      "via": "Vía Google News",
-      "language": "es",
-      "publishedAt": "2026-12-02T08:00:00.000Z",
-      "tier": 2,
-      "access": "mixed",
-      "endeavor": {
-        "company": "Clip",
-        "country": "México",
-        "vertical": "Fintech",
-        "url": "https://endeavor.org/entrepreneur-companies/?_search=clip#clip"
-      }
-    },
-    {
-      "id": "976c83964bcce987705a",
-      "sourceId": "endeavor-prensa",
-      "category": "endeavor",
-      "kind": "news",
-      "title": "Kavak, Bitso y Banco Plata: las 15 startups mexicanas que destacan en tecnología",
-      "excerpt": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZkNManRXNlpmWDRRUFBlRC1WdldnbVJfa1FDVjdONTJ0em9JMTc4a2tPWEZFNnFsNDB2T3JHaFFiQ3p4VkJsX0JwV2xCUkFpYll1NGdQbVZ5OFBqandlMExGNVlaMW92TnZ1QTlEOVNMQmdvcm9tUDI0aDdKSEFzckl5cG1sdGRwZHl0YnpPTlpyLWhDWDJPSXFMUWZZYkxnYUlvYmFGWXctZw?oc=5",
-      "source": "EL CEO",
-      "sourceUrl": "https://elceo.com/",
-      "via": "Vía Google News",
-      "language": "es",
-      "publishedAt": "2026-12-01T08:00:00.000Z",
-      "tier": 2,
-      "access": "mixed",
-      "endeavor": {
-        "company": "Bitso",
-        "country": "México",
-        "vertical": "Fintech",
-        "url": "https://endeavor.org/entrepreneur-companies/?_search=bitso#bitso"
-      }
-    },
-    {
-      "id": "e94609fcf833407dea00",
-      "sourceId": "endeavor-prensa",
-      "category": "endeavor",
-      "kind": "news",
-      "title": "Así Global66 se convirtió en la banca de los ciudadanos sin fronteras",
-      "excerpt": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORXlqbXFtZVY3SDdydzhsOVZQY2hoSmdINkdWdERGWXhaenFiQnZzMEVmTVh3SEZoR2FJY2RpU0VNZi1QQzd6UkhBeWVkNndwU3BlLWg2M2pOQnlzTWxhWnp1cndWVXFpWWFQRFVOdXdoUUlDNVNaTHo1akRESi1jWHRqOGRBbTlVTTRQZTJ3a2RtTTQ2ZHNaa3JqUnRRVFV1cXJXZllBYWhPbG82bGZrMTMxQQ?oc=5",
-      "source": "Forbes Colombia",
-      "sourceUrl": "https://forbes.co/",
-      "via": "Vía Google News",
-      "language": "es",
-      "publishedAt": "2026-12-01T08:00:00.000Z",
-      "tier": 2,
-      "access": "mixed",
-      "endeavor": {
-        "company": "Global66",
-        "country": "Chile",
-        "vertical": "Fintech",
-        "url": "https://endeavor.org/entrepreneur-companies/?_search=global66#global66"
-      }
-    },
-    {
       "id": "3544e8a1c5e6624566f9",
       "sourceId": "endeavor-prensa",
       "category": "endeavor",
@@ -9377,119 +9513,6 @@
         "country": "Argentina",
         "vertical": "Fintech",
         "url": "https://endeavor.org/entrepreneur-companies/?_search=pomelo#pomelo"
-      }
-    },
-    {
-      "id": "7802ebfbf1b25023d3e7",
-      "sourceId": "endeavor-prensa",
-      "category": "endeavor",
-      "kind": "news",
-      "title": "Pix Payment Volume Doubled on Black Friday, EBANX Data Shows",
-      "excerpt": "",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNckNVeUxkUVdqX2NkSmVDQkg1Y2FibUhobXFnWXFod3RpSHZIamlQR0RqOEY0UjJMRG1teWg2MUlvM3BVSVlyZFlMSDgzcy1vcnUyYWRKRk5lTWJsbmVKVkZhNUJFZFJDQkhlNFpKWGpPcGpwT2dlVUJKZXNUdE5LWUxZVG1ac0pjT09RZmMyMU9lTlFYN3hwSS13TWQ5aTR1TXNUV0pJOGg?oc=5",
-      "source": "PYMNTS.com",
-      "sourceUrl": "https://www.pymnts.com/",
-      "via": "Vía Google News",
-      "language": "en",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "tier": 2,
-      "access": "mixed",
-      "endeavor": {
-        "company": "Ebanx",
-        "country": "Brasil",
-        "vertical": "Fintech",
-        "url": "https://endeavor.org/entrepreneur-companies/?_search=ebanx#ebanx"
-      }
-    },
-    {
-      "id": "0bc4ec7627a9c7977758",
-      "sourceId": "endeavor-prensa",
-      "category": "endeavor",
-      "kind": "news",
-      "title": "Ualá: empresa, SIPRES, CAT y costos publicados",
-      "excerpt": "",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XQVZNRHI2dkgwb0dVMWNrTzJXZGx6NVp1a2VWTHdnZVFqTnZoSlljTlpvSnIyZ2x4aXdEYlZsdURJcnhqT2ZJS216ZTBIQTRNT0NCcnFFZm5MOGdCUHI2MTNnWk1fenVxMno4UTRVUHBpb2xydHVzT29QWFN4Zw?oc=5",
-      "source": "El Universal",
-      "sourceUrl": "https://www.eluniversal.com.mx/",
-      "via": "Vía Google News",
-      "language": "es",
-      "publishedAt": "2026-11-27T08:00:00.000Z",
-      "tier": 2,
-      "access": "mixed",
-      "endeavor": {
-        "company": "Ualá",
-        "country": "Argentina",
-        "vertical": "Fintech",
-        "url": "https://endeavor.org/entrepreneur-companies/?_search=uala#uala"
-      }
-    },
-    {
-      "id": "971e7eb42d94094d54b5",
-      "sourceId": "endeavor-prensa",
-      "category": "endeavor",
-      "kind": "news",
-      "title": "Black Friday 2026: órdenes en Rappi se dispararon 46% y estas son las cinco claves para comprar sin pagar de más",
-      "excerpt": "",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM0EtNnk5UHQ0eDJrbk9haDJOWTI2NHdtNlZZUExsb1pNXzZTaUFrU1J5d2ppN3V4aDd3dHhEeEVITG5DSVpwVkwtYzZ5bGxRNHlwYUhHdVVBdTNKN1Fid3g2UVlRTlVfS1R6dFk4Y1NpSHhQUXYtV1NSVllvRWh5OXhtdnFoUkJHTVFsd2dCOVhHVmVGTFg5Y29WVllEdzFBcVNkbnZLdkcxeG9GNTNLVGVOVXVrZzB1SGN0Q1RXTGQ1bWZDaHM4QmxrXzNGVDIyNmhJV3BfekpxUkR3YUgzdnQyWmk1T0XSAewBQVVfeXFMT2dYY0dwTlFwSVJXM0hFdXp1TWlleGhiZGtnT1MzQzFHVWRfNFJKNm5sV19Tdy1WT3lodEVjR0haV3lPZmNRZFItSlNLeWVhX1pnZkduVF9ZNHVlOEdSQ2p5NzJveFZBSWRWVjJxWmd5THNselF6aTFOUFZFMncxMDZRZ1EwUTNCbkFpQWgwSUJqdkstV01heUlmUmVUeEdKSjl3eXhxUXdoOU1Jb3VRQ2lFTjlVaUVWTWFVSi1DdTlCMEZ1eF9Bb2l3b2ExLXVNLVc3Z0xXOEhTeWNCeXpyR21lLXkxZm0waU16LVE?oc=5",
-      "source": "Portafolio.co",
-      "sourceUrl": "https://www.portafolio.co/",
-      "via": "Vía Google News",
-      "language": "es",
-      "publishedAt": "2026-11-26T08:00:00.000Z",
-      "tier": 2,
-      "access": "mixed",
-      "coverage": [
-        "LaRepublica.co"
-      ],
-      "endeavor": {
-        "company": "Rappi",
-        "country": "Colombia",
-        "vertical": "Comercio",
-        "url": "https://endeavor.org/entrepreneur-companies/?_search=rappi#rappi"
-      }
-    },
-    {
-      "id": "b7626ec24d3df4de2108",
-      "sourceId": "endeavor-prensa",
-      "category": "endeavor",
-      "kind": "news",
-      "title": "Uber, Rappi Face Fresh Tax Squeeze After Mexico Gig-Labor Reform",
-      "excerpt": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbVFFdllvN090UVRJejRSZEJQY1p1UVBHMWRNZGszREc4S2NCSnIzVmQ2TklYZmlQY1hzN3owdEZjNlJHT010emJic01VRFIwVDhaeHdkVk9nWTVpeFktcjcyb1FCbnY5QmR5YzUxUTIyZXRBUlhYSHhwZlFDUUQ4dTc4cklUQy12cVcza0hEV2xOY2stVzNSMmxrR2Zvc2xTdWhlWVVTckJmbVRQYUpMR0JvNzc?oc=5",
-      "source": "Bloomberg.com",
-      "sourceUrl": "https://www.bloomberg.com/",
-      "via": "Vía Google News",
-      "language": "en",
-      "publishedAt": "2026-11-25T08:00:00.000Z",
-      "tier": 2,
-      "access": "mixed",
-      "endeavor": {
-        "company": "Rappi",
-        "country": "Colombia",
-        "vertical": "Comercio",
-        "url": "https://endeavor.org/entrepreneur-companies/?_search=rappi#rappi"
-      }
-    },
-    {
-      "id": "8307f0b8ef248e63a432",
-      "sourceId": "endeavor-prensa",
-      "category": "endeavor",
-      "kind": "news",
-      "title": "Compras de clientes de Global66 en Black Friday llegarían a US$7,2 millones en 2026",
-      "excerpt": "",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMVdtMjNwN2J0UVhQZmpXallUMEthYjk2VmNyWllKeFUtM3JoYzdiWTJoUHFsOWJESW1BVkprRE1WcF9JTk9QY3NuanB0anB1cm1FZG5nWlUwV2hNX3NEY1lNR183ckVRV3FTa1FjQW1PdjN1Tm5ZTE9IVWRnUWlISTRxcnY5c2pibWdmM1k5U0JydDJueVl6RUxVdW9uOUNQcGg5Rm5Od0Q0cV9CeVVWTDVaMzZVYnRuVmdrakRrY1BvQndUZ1HSAcYBQVVfeXFMTVIzX3FsbW92MDZUY3k2b3NpTExCLXZiT3RDVGd2NE1UNEl3S1BTb2tqbGFndllqWEhqQU01Z3BVbDNwOFZKN3N2aUw4QUI2bVZvaGZ0SXBRTVdoTEhFTlR0N1JlTkE1b21WVUtHdE96a1hSOFVpUE5zVzRpLWhLQnAwM0tHTWxmaDdkWWNaM054TnhKeGhBaHhLNVhSTC0yd1AwblFNMHhfR3VrWUdaS2ZDRkdqU0xRc2dlYUFDYW1RRmRxSlVB?oc=5",
-      "source": "LaRepublica.co",
-      "sourceUrl": "https://www.larepublica.co/",
-      "via": "Vía Google News",
-      "language": "es",
-      "publishedAt": "2026-11-23T08:00:00.000Z",
-      "tier": 2,
-      "access": "mixed",
-      "endeavor": {
-        "company": "Global66",
-        "country": "Chile",
-        "vertical": "Fintech",
-        "url": "https://endeavor.org/entrepreneur-companies/?_search=global66#global66"
       }
     },
     {
@@ -9722,8 +9745,8 @@
       "language": "es",
       "url": "https://www.bce.fin.ec/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 2,
       "funnel": {
         "read": 6,
@@ -9745,17 +9768,17 @@
       "language": "es",
       "url": "https://www.primicias.ec/economia/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
-      "recentCount": 19,
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
+      "recentCount": 20,
       "funnel": {
         "read": 39,
         "foreign": 0,
         "undated": 0,
         "host": 0,
         "normalize": 3,
-        "topic": 33,
-        "accepted": 3
+        "topic": 31,
+        "accepted": 5
       }
     },
     {
@@ -9768,16 +9791,16 @@
       "language": "es",
       "url": "https://www.eluniverso.com/economia/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 19,
       "funnel": {
-        "read": 17,
+        "read": 16,
         "foreign": 0,
         "undated": 0,
         "host": 0,
         "normalize": 0,
-        "topic": 13,
+        "topic": 12,
         "accepted": 4
       }
     },
@@ -9791,8 +9814,8 @@
       "language": "es",
       "url": "https://www.forbes.com.ec/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 5,
       "funnel": {
         "read": 100,
@@ -9815,8 +9838,8 @@
       "language": "es",
       "url": "https://www.bloomberglinea.com/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 2,
       "funnel": {
         "read": 24,
@@ -9838,8 +9861,8 @@
       "language": "es",
       "url": "https://www.elcomercio.com/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 7,
       "funnel": {
         "read": 100,
@@ -9862,8 +9885,8 @@
       "language": "es",
       "url": "https://www.teleamazonas.com/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 6,
       "funnel": {
         "read": 100,
@@ -9886,8 +9909,8 @@
       "language": "es",
       "url": "https://www.lahora.com.ec/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 9,
       "funnel": {
         "read": 100,
@@ -9910,14 +9933,14 @@
       "language": "es",
       "url": "https://news.google.com/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 13,
       "funnel": {
-        "read": 115,
+        "read": 116,
         "foreign": 0,
         "undated": 0,
-        "host": 70,
+        "host": 71,
         "normalize": 0,
         "topic": 15,
         "accepted": 30
@@ -9933,8 +9956,8 @@
       "language": "es",
       "url": "https://www.cfn.fin.ec/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 0,
       "funnel": {
         "read": 10,
@@ -9956,8 +9979,8 @@
       "language": "es",
       "url": "https://contenido.bce.fin.ec/ultimas-publicaciones/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 9,
       "funnel": {
         "read": 33,
@@ -9979,7 +10002,7 @@
       "language": "es",
       "url": "https://www.bce.fin.ec/junta-de-politica-y-regulacion-financiera-y-monetaria/resoluciones/resoluciones-emitidas/",
       "status": "error",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
       "lastSuccessAt": "2026-12-11T03:28:03.118Z",
       "recentCount": 0
     },
@@ -9993,7 +10016,7 @@
       "language": "es",
       "url": "https://www.bce.fin.ec/banco-central-del-ecuador/resoluciones-administrativas/",
       "status": "error",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
       "lastSuccessAt": "2026-12-11T03:28:03.118Z",
       "recentCount": 1
     },
@@ -10007,16 +10030,16 @@
       "language": "es",
       "url": "https://news.google.com/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 8,
       "funnel": {
         "read": 100,
         "foreign": 0,
         "undated": 0,
         "host": 0,
-        "normalize": 5,
-        "topic": 91,
+        "normalize": 8,
+        "topic": 88,
         "accepted": 4,
         "saturated": true
       }
@@ -10031,8 +10054,8 @@
       "language": "es",
       "url": "https://www.registroficial.gob.ec/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 23,
       "funnel": {
         "read": 8,
@@ -10054,8 +10077,8 @@
       "language": "es",
       "url": "https://www.seps.gob.ec/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 0,
       "funnel": {
         "read": 10,
@@ -10077,7 +10100,7 @@
       "language": "es",
       "url": "https://www.superbancos.gob.ec/",
       "status": "error",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
       "lastSuccessAt": "2026-12-09T05:45:48.385Z",
       "recentCount": 0
     },
@@ -10091,8 +10114,8 @@
       "language": "es",
       "url": "https://www.supercias.gob.ec/portalscvs/Noticias/Noticias.php",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 0,
       "funnel": {
         "read": 123,
@@ -10114,8 +10137,8 @@
       "language": "es",
       "url": "https://www.finanzas.gob.ec/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 0,
       "funnel": {
         "read": 10,
@@ -10136,19 +10159,10 @@
       "access": "open",
       "language": "es",
       "url": "https://www.uafe.gob.ec/",
-      "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
+      "status": "error",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
       "lastSuccessAt": "2026-12-22T21:57:39.287Z",
-      "recentCount": 3,
-      "funnel": {
-        "read": 10,
-        "foreign": 0,
-        "undated": 0,
-        "host": 0,
-        "normalize": 6,
-        "topic": 1,
-        "accepted": 3
-      }
+      "recentCount": 3
     },
     {
       "id": "iupana",
@@ -10160,8 +10174,8 @@
       "language": "es",
       "url": "https://iupana.com/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 2,
       "funnel": {
         "read": 10,
@@ -10183,16 +10197,16 @@
       "language": "es",
       "url": "https://www.eleconomista.com.mx/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 9,
       "funnel": {
-        "read": 98,
+        "read": 99,
         "foreign": 0,
         "undated": 0,
         "host": 0,
-        "normalize": 1,
-        "topic": 60,
+        "normalize": 0,
+        "topic": 62,
         "accepted": 37
       }
     },
@@ -10206,8 +10220,8 @@
       "language": "es",
       "url": "https://www.larepublica.co/finanzas",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 11,
       "funnel": {
         "read": 60,
@@ -10215,8 +10229,8 @@
         "undated": 0,
         "host": 0,
         "normalize": 0,
-        "topic": 53,
-        "accepted": 7
+        "topic": 54,
+        "accepted": 6
       }
     },
     {
@@ -10229,9 +10243,9 @@
       "language": "en",
       "url": "https://latamlist.com/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
-      "recentCount": 13,
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
+      "recentCount": 12,
       "funnel": {
         "read": 10,
         "foreign": 0,
@@ -10252,8 +10266,8 @@
       "language": "es",
       "url": "https://www.bloomberglinea.com/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 6,
       "funnel": {
         "read": 48,
@@ -10275,8 +10289,8 @@
       "language": "es",
       "url": "https://expansion.mx/economia",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 6,
       "funnel": {
         "read": 50,
@@ -10298,8 +10312,8 @@
       "language": "es",
       "url": "https://www.df.cl/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 2,
       "funnel": {
         "read": 46,
@@ -10321,17 +10335,17 @@
       "language": "es",
       "url": "https://www.iproup.com/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
-      "recentCount": 15,
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
+      "recentCount": 16,
       "funnel": {
         "read": 100,
         "foreign": 0,
         "undated": 0,
         "host": 0,
         "normalize": 1,
-        "topic": 25,
-        "accepted": 74,
+        "topic": 24,
+        "accepted": 75,
         "saturated": true
       }
     },
@@ -10345,17 +10359,17 @@
       "language": "es",
       "url": "https://www.latamfintech.co/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 16,
       "funnel": {
-        "read": 85,
+        "read": 84,
         "foreign": 0,
         "undated": 0,
         "host": 0,
         "normalize": 11,
         "topic": 13,
-        "accepted": 61
+        "accepted": 60
       }
     },
     {
@@ -10368,17 +10382,17 @@
       "language": "es",
       "url": "https://endeavor.org/entrepreneur-companies/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
-      "recentCount": 68,
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
+      "recentCount": 69,
       "funnel": {
-        "read": 694,
+        "read": 341,
         "foreign": 0,
         "undated": 0,
-        "host": 496,
-        "normalize": 55,
-        "topic": 12,
-        "accepted": 131,
+        "host": 219,
+        "normalize": 101,
+        "topic": 5,
+        "accepted": 16,
         "saturated": true
       }
     },
@@ -10392,8 +10406,8 @@
       "language": "es",
       "url": "https://www.endeavor.org.ar/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 3,
       "funnel": {
         "read": 10,
@@ -10415,9 +10429,9 @@
       "language": "en",
       "url": "https://www.paymentsdive.com/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
-      "recentCount": 5,
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
+      "recentCount": 8,
       "funnel": {
         "read": 10,
         "foreign": 0,
@@ -10438,8 +10452,8 @@
       "language": "es",
       "url": "https://www.expansion.com/empresas/banca.html",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 5,
       "funnel": {
         "read": 50,
@@ -10461,8 +10475,8 @@
       "language": "en",
       "url": "https://www.ft.com/banking",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 1,
       "funnel": {
         "read": 25,
@@ -10484,9 +10498,9 @@
       "language": "en",
       "url": "https://www.finextra.com/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
-      "recentCount": 5,
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
+      "recentCount": 8,
       "funnel": {
         "read": 100,
         "foreign": 0,
@@ -10508,17 +10522,17 @@
       "language": "en",
       "url": "https://thepaypers.com/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 12,
       "funnel": {
-        "read": 68,
+        "read": 69,
         "foreign": 0,
         "undated": 0,
         "host": 0,
         "normalize": 0,
         "topic": 2,
-        "accepted": 66
+        "accepted": 67
       }
     },
     {
@@ -10531,8 +10545,8 @@
       "language": "en",
       "url": "https://www.fintechfutures.com/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 3,
       "funnel": {
         "read": 100,
@@ -10555,8 +10569,8 @@
       "language": "en",
       "url": "https://www.bankingdive.com/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 0,
       "funnel": {
         "read": 10,
@@ -10578,8 +10592,8 @@
       "language": "en",
       "url": "https://www.thebanker.com/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 5,
       "funnel": {
         "read": 100,
@@ -10587,8 +10601,8 @@
         "undated": 0,
         "host": 0,
         "normalize": 2,
-        "topic": 31,
-        "accepted": 67,
+        "topic": 30,
+        "accepted": 68,
         "saturated": true
       }
     },
@@ -10602,9 +10616,9 @@
       "language": "en",
       "url": "https://www.americanbanker.com/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
-      "recentCount": 8,
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
+      "recentCount": 4,
       "funnel": {
         "read": 10,
         "foreign": 0,
@@ -10625,17 +10639,17 @@
       "language": "en",
       "url": "https://www.pymnts.com/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
-      "recentCount": 8,
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
+      "recentCount": 7,
       "funnel": {
         "read": 10,
         "foreign": 0,
         "undated": 0,
         "host": 0,
         "normalize": 0,
-        "topic": 4,
-        "accepted": 6
+        "topic": 8,
+        "accepted": 2
       }
     },
     {
@@ -10648,8 +10662,8 @@
       "language": "en",
       "url": "https://www.ecb.europa.eu/press/html/index.en.html",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 3,
       "funnel": {
         "read": 15,
@@ -10671,8 +10685,8 @@
       "language": "en",
       "url": "https://www.bis.org/cbspeeches/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 3,
       "funnel": {
         "read": 50,
@@ -10694,8 +10708,8 @@
       "language": "en",
       "url": "https://www.ft.com/fintech",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 0,
       "funnel": {
         "read": 25,
@@ -10717,9 +10731,9 @@
       "language": "en",
       "url": "https://www.wsj.com/finance",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
-      "recentCount": 3,
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
+      "recentCount": 2,
       "funnel": {
         "read": 61,
         "foreign": 0,
@@ -10740,8 +10754,8 @@
       "language": "en",
       "url": "https://www.fsb.org/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 3,
       "funnel": {
         "read": 10,
@@ -10763,8 +10777,8 @@
       "language": "en",
       "url": "https://www.bankofengland.co.uk/news",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 1,
       "funnel": {
         "read": 50,
@@ -10786,8 +10800,8 @@
       "language": "en",
       "url": "https://www.eba.europa.eu/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 6,
       "funnel": {
         "read": 10,
@@ -10809,8 +10823,8 @@
       "language": "en",
       "url": "https://www.bankingsupervision.europa.eu/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 2,
       "funnel": {
         "read": 15,
@@ -10832,8 +10846,8 @@
       "language": "en",
       "url": "https://www.bis.org/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 2,
       "funnel": {
         "read": 20,
@@ -10855,7 +10869,7 @@
       "language": "en",
       "url": "https://fintechbusinessweekly.substack.com/",
       "status": "error",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
       "lastSuccessAt": "2026-12-22T08:54:10.097Z",
       "recentCount": 4
     },
@@ -10869,8 +10883,8 @@
       "language": "en",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 1,
       "funnel": {
         "read": 20,
@@ -10892,8 +10906,8 @@
       "language": "en",
       "url": "https://www.occ.gov/news-issuances/news-releases/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 2,
       "funnel": {
         "read": 10,
@@ -10915,9 +10929,9 @@
       "language": "es",
       "url": "https://cincodias.elpais.com/criptoactivos/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
-      "recentCount": 11,
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
+      "recentCount": 10,
       "funnel": {
         "read": 25,
         "foreign": 0,
@@ -10938,16 +10952,16 @@
       "language": "en",
       "url": "https://www.reuters.com/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 14,
       "funnel": {
-        "read": 84,
+        "read": 88,
         "foreign": 0,
         "undated": 0,
         "host": 0,
         "normalize": 0,
-        "topic": 57,
+        "topic": 61,
         "accepted": 27
       }
     },
@@ -10961,8 +10975,8 @@
       "language": "en",
       "url": "https://www.ft.com/cryptofinance",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 3,
       "funnel": {
         "read": 25,
@@ -10984,8 +10998,8 @@
       "language": "es",
       "url": "https://www.expansion.com/mercados/criptomonedas.html",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 4,
       "funnel": {
         "read": 50,
@@ -11007,8 +11021,8 @@
       "language": "es",
       "url": "https://www.bloomberglinea.com/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 4,
       "funnel": {
         "read": 8,
@@ -11030,8 +11044,8 @@
       "language": "en",
       "url": "https://www.theblock.co/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 11,
       "funnel": {
         "read": 19,
@@ -11053,8 +11067,8 @@
       "language": "en",
       "url": "https://decrypt.co/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 7,
       "funnel": {
         "read": 35,
@@ -11076,9 +11090,9 @@
       "language": "en",
       "url": "https://www.coindesk.com/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
-      "recentCount": 12,
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
+      "recentCount": 13,
       "funnel": {
         "read": 15,
         "foreign": 0,
@@ -11099,8 +11113,8 @@
       "language": "es",
       "url": "https://www.criptonoticias.com/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 6,
       "funnel": {
         "read": 10,
@@ -11122,8 +11136,8 @@
       "language": "en",
       "url": "https://www.chainalysis.com/blog/",
       "status": "ok",
-      "checkedAt": "2026-12-22T21:57:39.287Z",
-      "lastSuccessAt": "2026-12-22T21:57:39.287Z",
+      "checkedAt": "2026-12-23T02:20:21.140Z",
+      "lastSuccessAt": "2026-12-23T02:20:21.140Z",
       "recentCount": 6,
       "funnel": {
         "read": 10,
@@ -11170,7 +11184,7 @@
       "https://www.bce.fin.ec/storage/BCE/resoluciones/BCE-GG-023-2026.pdf": "2026-11-26T15:25:23.000Z"
     },
     "endeavor-prensa": {
-      "cursor": 6,
+      "cursor": 10,
       "lots": 30
     },
     "editorial": {
@@ -12079,6 +12093,13 @@
           "at": "2026-12-17T21:13:10.881Z",
           "p": "2026-12-17T16:53:00.000Z"
         },
+        "939bf595b309f6f72067": {
+          "s": 45,
+          "c": "allugg-fidc-polo-capital",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-18T18:54:54.467Z",
+          "p": "2026-12-17T16:49:02.000Z"
+        },
         "0739e69d35f3c62016bd": {
           "s": 35,
           "c": "usdgo-wisdomtree-liquidez",
@@ -12533,6 +12554,13 @@
           "m": "claude-opus-5-5",
           "at": "2026-12-17T09:50:15.390Z",
           "p": "2026-12-17T08:56:36.000Z"
+        },
+        "e3239c5c3b3fb628e0b9": {
+          "s": 66,
+          "c": "mercado-libre-demanda-datos-creditos",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-17T16:34:33.767Z",
+          "p": "2026-12-17T08:45:20.000Z"
         },
         "ca6077311f24065e3e94": {
           "s": 35,
@@ -12989,13 +13017,6 @@
           "at": "2026-12-18T00:36:26.522Z",
           "p": "2026-12-16T16:13:20.000Z"
         },
-        "59159549d81b34142534": {
-          "s": 70,
-          "c": "ramp-ronda-valoracion",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-16T21:44:11.509Z",
-          "p": "2026-12-16T16:04:00.000Z"
-        },
         "e8c89f413d5e2a45df69": {
           "s": 12,
           "c": "perplexity-valoracion-nvidia",
@@ -13135,13 +13156,6 @@
           "m": "claude-opus-5-5",
           "at": "2026-12-16T21:44:11.509Z",
           "p": "2026-12-16T13:23:00.000Z"
-        },
-        "b6f5e27aa7bdb2fa3f24": {
-          "s": 70,
-          "c": "klarna-ftc-acuerdo-multa",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-16T21:44:11.509Z",
-          "p": "2026-12-16T13:20:00.000Z"
         },
         "13e92ebb225bac51dc1f": {
           "s": 35,
@@ -13436,6 +13450,13 @@
           "m": "claude-opus-5-5",
           "at": "2026-12-16T12:24:34.451Z",
           "p": "2026-12-16T08:12:32.000Z"
+        },
+        "98ab07b389c60f1f595b": {
+          "s": 45,
+          "c": "renta-4-cierre-hedge-fund-cripto",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-16T12:24:34.451Z",
+          "p": "2026-12-16T07:59:32.000Z"
         },
         "ac93da321ffa3ab5b163": {
           "s": 68,
@@ -14340,13 +14361,6 @@
           "at": "2026-12-15T05:07:23.563Z",
           "p": "2026-12-14T18:30:36.000Z"
         },
-        "af6cb09de60e8dcee546": {
-          "s": 15,
-          "c": "credito-bancario-guia",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-16T01:11:28.352Z",
-          "p": "2026-12-14T18:10:00.000Z"
-        },
         "b90a029b85d6250727d5": {
           "s": 88,
           "c": "occ-genius-solicitudes-stablecoins",
@@ -14731,6 +14745,13 @@
           "m": "claude-opus-5-5",
           "at": "2026-12-17T09:50:15.390Z",
           "p": "2026-12-14T09:00:00.000Z"
+        },
+        "af6cb09de60e8dcee546": {
+          "s": 15,
+          "c": "credito-bancario-guia",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-16T01:11:28.352Z",
+          "p": "2026-12-14T08:00:00.000Z"
         },
         "38a6e3c563bcb61b7c9f": {
           "s": 12,
@@ -15656,6 +15677,13 @@
           "at": "2026-12-11T03:28:03.118Z",
           "p": "2026-12-10T23:00:00.000Z"
         },
+        "d188467a8a4f55e2e58c": {
+          "s": 72,
+          "c": "affirm-aprobacion-fdic-banco",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-11T03:28:03.118Z",
+          "p": "2026-12-10T22:58:25.000Z"
+        },
         "b6d42b0af62c406ae9f2": {
           "s": 15,
           "c": "hanmi-reestructura-inversiones",
@@ -16090,6 +16118,13 @@
           "at": "2026-12-11T03:28:03.118Z",
           "p": "2026-12-10T12:35:19.000Z"
         },
+        "e21c3d14de49f52438cf": {
+          "s": 20,
+          "c": "piraeus-bank-docentes-grecia",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-13T02:54:58.264Z",
+          "p": "2026-12-10T12:34:32.000Z"
+        },
         "d188dbec901f0df7f588": {
           "s": 38,
           "c": "silq-financiacion-compromisos",
@@ -16321,11 +16356,11 @@
           "at": "2026-12-10T09:37:33.097Z",
           "p": "2026-12-10T08:00:00.000Z"
         },
-        "e21c3d14de49f52438cf": {
-          "s": 20,
-          "c": "piraeus-bank-docentes-grecia",
+        "d2311bda64a96b9a43fc": {
+          "s": 45,
+          "c": "eeuu-supervision-resiliencia-svb",
           "m": "claude-opus-5-5",
-          "at": "2026-12-13T02:54:58.264Z",
+          "at": "2026-12-10T09:37:33.097Z",
           "p": "2026-12-10T08:00:00.000Z"
         },
         "c3da58ca86b398ee78c8": {
@@ -16341,13 +16376,6 @@
           "m": "claude-opus-5-5",
           "at": "2026-12-10T09:37:33.097Z",
           "p": "2026-12-10T07:55:58.000Z"
-        },
-        "d2311bda64a96b9a43fc": {
-          "s": 45,
-          "c": "eeuu-supervision-resiliencia-svb",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-10T09:37:33.097Z",
-          "p": "2026-12-10T06:17:48.000Z"
         },
         "32ff420e0b45686ddcf5": {
           "s": 88,
@@ -17063,13 +17091,6 @@
           "at": "2026-12-09T20:58:16.177Z",
           "p": "2026-12-09T08:00:00.000Z"
         },
-        "23c4171ecd3a81101552": {
-          "s": 38,
-          "c": "dia-q-computacion-cuantica-riesgo",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-09T20:58:16.177Z",
-          "p": "2026-12-09T08:00:00.000Z"
-        },
         "9bb48dfd0fce94a08f77": {
           "s": 35,
           "c": "banca-familia-tendencia-2027",
@@ -17089,6 +17110,34 @@
           "c": "kushki-expansion-argentina",
           "m": "claude-opus-5-5",
           "at": "2026-12-10T09:37:33.097Z",
+          "p": "2026-12-09T08:00:00.000Z"
+        },
+        "2a40b50ded63ac048725": {
+          "s": 35,
+          "c": "asia-activos-tokenizados-analisis",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-17T09:50:15.390Z",
+          "p": "2026-12-09T08:00:00.000Z"
+        },
+        "990d2f298f54221d58c7": {
+          "s": 38,
+          "c": "obin-serie-a-agentes-ia",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-18T13:52:29.233Z",
+          "p": "2026-12-09T08:00:00.000Z"
+        },
+        "172ae90e72d313298ab7": {
+          "s": 45,
+          "c": "belize-bank-iso20022-aqua",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-10T09:37:33.097Z",
+          "p": "2026-12-09T08:00:00.000Z"
+        },
+        "23c4171ecd3a81101552": {
+          "s": 38,
+          "c": "dia-q-computacion-cuantica-riesgo",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-09T20:58:16.177Z",
           "p": "2026-12-09T08:00:00.000Z"
         },
         "c863108db627df20f8f1": {
@@ -17117,27 +17166,6 @@
           "c": "bitso-genesis-competencia-trading",
           "m": "claude-opus-5-5",
           "at": "2026-12-12T11:06:17.552Z",
-          "p": "2026-12-09T08:00:00.000Z"
-        },
-        "2a40b50ded63ac048725": {
-          "s": 35,
-          "c": "asia-activos-tokenizados-analisis",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-17T09:50:15.390Z",
-          "p": "2026-12-09T08:00:00.000Z"
-        },
-        "990d2f298f54221d58c7": {
-          "s": 38,
-          "c": "obin-serie-a-agentes-ia",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-18T13:52:29.233Z",
-          "p": "2026-12-09T08:00:00.000Z"
-        },
-        "172ae90e72d313298ab7": {
-          "s": 45,
-          "c": "belize-bank-iso20022-aqua",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-10T09:37:33.097Z",
           "p": "2026-12-09T08:00:00.000Z"
         },
         "93b4a9bdbc2342bd02d5": {
@@ -17903,13 +17931,6 @@
           "at": "2026-12-09T05:45:48.385Z",
           "p": "2026-12-08T08:00:00.000Z"
         },
-        "fa2aec6111892a9203d9": {
-          "s": 55,
-          "c": "mercado-libre-compras-corporativas",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-08T20:27:05.055Z",
-          "p": "2026-12-08T08:00:00.000Z"
-        },
         "899c2ea9bdda3320bb6a": {
           "s": 40,
           "c": "lseg-reflexivity-ronda-serie-c",
@@ -17936,6 +17957,13 @@
           "c": "stanchart-ciberataque-ecb-ia",
           "m": "claude-opus-5-5",
           "at": "2026-12-13T02:54:58.264Z",
+          "p": "2026-12-08T08:00:00.000Z"
+        },
+        "fa2aec6111892a9203d9": {
+          "s": 55,
+          "c": "mercado-libre-compras-corporativas",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-08T20:27:05.055Z",
           "p": "2026-12-08T08:00:00.000Z"
         },
         "c88ddddd12d0ff55178e": {
@@ -18666,20 +18694,6 @@
           "at": "2026-12-08T20:27:05.055Z",
           "p": "2026-12-07T08:00:00.000Z"
         },
-        "c0b6c04d87a9f9afce35": {
-          "s": 60,
-          "c": "mercado-libre-bloqueo-agentes-ia",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-08T20:27:05.055Z",
-          "p": "2026-12-07T08:00:00.000Z"
-        },
-        "1cb8822f6760a3de895e": {
-          "s": 40,
-          "c": "bitso-estrategia-seguridad-digital",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-07T21:53:59.108Z",
-          "p": "2026-12-07T08:00:00.000Z"
-        },
         "7a9ff0317fc803327687": {
           "s": 40,
           "c": "sarwa-serie-c-40-millones",
@@ -18706,6 +18720,20 @@
           "c": "stablecoins-tesoros-caida-cripto",
           "m": "claude-opus-5-5",
           "at": "2026-12-04T17:58:14.582Z",
+          "p": "2026-12-07T08:00:00.000Z"
+        },
+        "c0b6c04d87a9f9afce35": {
+          "s": 60,
+          "c": "mercado-libre-bloqueo-agentes-ia",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-08T20:27:05.055Z",
+          "p": "2026-12-07T08:00:00.000Z"
+        },
+        "1cb8822f6760a3de895e": {
+          "s": 40,
+          "c": "bitso-estrategia-seguridad-digital",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-07T21:53:59.108Z",
           "p": "2026-12-07T08:00:00.000Z"
         },
         "2f3731edcb1d9a272ff3": {
@@ -18939,6 +18967,13 @@
           "at": "2026-12-05T09:04:03.207Z",
           "p": "2026-12-05T08:00:00.000Z"
         },
+        "0f5e4b6ffd121637e304": {
+          "s": 50,
+          "c": "binance-programa-cifrado-ia",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-05T17:59:13.229Z",
+          "p": "2026-12-05T08:00:00.000Z"
+        },
         "4b17fad02dfef396956c": {
           "s": 58,
           "c": "mercado-libre-bloqueo-agentes-ia",
@@ -18958,13 +18993,6 @@
           "c": "mercado-libre-banco-clima-negocios",
           "m": "claude-opus-5-5",
           "at": "2026-12-07T08:11:23.383Z",
-          "p": "2026-12-05T08:00:00.000Z"
-        },
-        "0f5e4b6ffd121637e304": {
-          "s": 50,
-          "c": "binance-programa-cifrado-ia",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-05T17:59:13.229Z",
           "p": "2026-12-05T08:00:00.000Z"
         },
         "e494d5d85520d71d105d": {
@@ -19758,20 +19786,6 @@
           "at": "2026-12-04T17:58:14.582Z",
           "p": "2026-12-04T08:00:00.000Z"
         },
-        "b99c2348aed07c602f24": {
-          "s": 88,
-          "c": "mercado-pago-licencia-bancaria-argentina",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-04T17:58:14.582Z",
-          "p": "2026-12-04T08:00:00.000Z"
-        },
-        "b8e1ac12e0f1ace1b93b": {
-          "s": 45,
-          "c": "mexico-ley-economia-digital-agregadores",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-04T17:58:14.582Z",
-          "p": "2026-12-04T08:00:00.000Z"
-        },
         "61f26fa86b4889909fd9": {
           "s": 15,
           "c": "thebanker-premios-asia-pacifico",
@@ -19791,6 +19805,20 @@
           "c": "oncd-nsa-cisa-criptografia",
           "m": "claude-opus-5-5",
           "at": "2026-12-04T08:37:21.818Z",
+          "p": "2026-12-04T08:00:00.000Z"
+        },
+        "b99c2348aed07c602f24": {
+          "s": 88,
+          "c": "mercado-pago-licencia-bancaria-argentina",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-04T17:58:14.582Z",
+          "p": "2026-12-04T08:00:00.000Z"
+        },
+        "b8e1ac12e0f1ace1b93b": {
+          "s": 45,
+          "c": "mexico-ley-economia-digital-agregadores",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-04T17:58:14.582Z",
           "p": "2026-12-04T08:00:00.000Z"
         },
         "07f8ccc2603861cab6f9": {
@@ -20682,18 +20710,11 @@
           "at": "2026-12-04T08:37:21.818Z",
           "p": "2026-12-03T08:00:00.000Z"
         },
-        "a5fa4ff19c322f641f6b": {
-          "s": 45,
-          "c": "bancos-competencia-mercado-pago",
+        "4f65948ee58d15ad30c7": {
+          "s": 25,
+          "c": "bank-of-ireland-gimi-educacion",
           "m": "claude-opus-5-5",
-          "at": "2026-12-14T07:53:51.958Z",
-          "p": "2026-12-03T08:00:00.000Z"
-        },
-        "b71d64855f2a01b9d3fb": {
-          "s": 88,
-          "c": "mercado-pago-licencia-bancaria-argentina",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-04T17:58:14.582Z",
+          "at": "2026-12-08T07:42:46.792Z",
           "p": "2026-12-03T08:00:00.000Z"
         },
         "056c1c86bb63d04a8161": {
@@ -20701,27 +20722,6 @@
           "c": "mercado-pago-licencia-bancaria-argentina",
           "m": "claude-opus-5-5",
           "at": "2026-12-06T07:32:36.486Z",
-          "p": "2026-12-03T08:00:00.000Z"
-        },
-        "e78940844ebd7ac586c9": {
-          "s": 40,
-          "c": "bitso-impuesto-remesas-eeuu",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-04T17:58:14.582Z",
-          "p": "2026-12-03T08:00:00.000Z"
-        },
-        "f1ba5d5263518b66c1cf": {
-          "s": 55,
-          "c": "bitso-estrategia-2027-inversiones",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-04T17:58:14.582Z",
-          "p": "2026-12-03T08:00:00.000Z"
-        },
-        "4f65948ee58d15ad30c7": {
-          "s": 25,
-          "c": "bank-of-ireland-gimi-educacion",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-08T07:42:46.792Z",
           "p": "2026-12-03T08:00:00.000Z"
         },
         "a42f546058cb081b0bf2": {
@@ -20750,6 +20750,34 @@
           "c": "trump-cripto-consolidacion-acciones",
           "m": "claude-opus-5-5",
           "at": "2026-12-04T08:37:21.818Z",
+          "p": "2026-12-03T08:00:00.000Z"
+        },
+        "a5fa4ff19c322f641f6b": {
+          "s": 45,
+          "c": "bancos-competencia-mercado-pago",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-14T07:53:51.958Z",
+          "p": "2026-12-03T08:00:00.000Z"
+        },
+        "b71d64855f2a01b9d3fb": {
+          "s": 88,
+          "c": "mercado-pago-licencia-bancaria-argentina",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-04T17:58:14.582Z",
+          "p": "2026-12-03T08:00:00.000Z"
+        },
+        "e78940844ebd7ac586c9": {
+          "s": 40,
+          "c": "bitso-impuesto-remesas-eeuu",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-04T17:58:14.582Z",
+          "p": "2026-12-03T08:00:00.000Z"
+        },
+        "f1ba5d5263518b66c1cf": {
+          "s": 55,
+          "c": "bitso-estrategia-2027-inversiones",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-04T17:58:14.582Z",
           "p": "2026-12-03T08:00:00.000Z"
         },
         "465c89244e70ae1c2a8a": {
@@ -21291,13 +21319,6 @@
           "at": "2026-12-02T10:53:17.234Z",
           "p": "2026-12-02T08:13:59.000Z"
         },
-        "61fe32ef916469f4ae23": {
-          "s": 92,
-          "c": "mercado-pago-licencia-bancaria-argentina",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-03T13:25:12.429Z",
-          "p": "2026-12-02T08:00:00.000Z"
-        },
         "ae9baedb8641c0bc8765": {
           "s": 25,
           "c": "oye-cracks-pagos-digitales-ventas",
@@ -21308,6 +21329,13 @@
         "1333416c840fb9a2b68b": {
           "s": 30,
           "c": "buffett-nubank-america-latina",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-03T13:25:12.429Z",
+          "p": "2026-12-02T08:00:00.000Z"
+        },
+        "61fe32ef916469f4ae23": {
+          "s": 92,
+          "c": "mercado-pago-licencia-bancaria-argentina",
           "m": "claude-opus-5-5",
           "at": "2026-12-03T13:25:12.429Z",
           "p": "2026-12-02T08:00:00.000Z"
@@ -21331,6 +21359,69 @@
           "c": "justoken-ronda-tokenizacion",
           "m": "claude-opus-5-5",
           "at": "2026-12-04T17:58:14.582Z",
+          "p": "2026-12-02T08:00:00.000Z"
+        },
+        "6c3fb0ba505c02df6d9d": {
+          "s": 62,
+          "c": "krungthai-mastercard-comercio-agentico",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-02T10:53:17.234Z",
+          "p": "2026-12-02T08:00:00.000Z"
+        },
+        "84748963c86fffbe61c2": {
+          "s": 35,
+          "c": "bnp-paribas-venta-bmci",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-05T17:59:13.229Z",
+          "p": "2026-12-02T08:00:00.000Z"
+        },
+        "f37cb48feb7c41864f85": {
+          "s": 40,
+          "c": "luminate-bank-adquisiciones-hipotecas",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-02T10:53:17.234Z",
+          "p": "2026-12-02T08:00:00.000Z"
+        },
+        "ef7fa9a4b3f72425f545": {
+          "s": 30,
+          "c": "wealthsimple-nuevo-ctoo",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-03T13:25:12.429Z",
+          "p": "2026-12-02T08:00:00.000Z"
+        },
+        "563ce9255635836673bb": {
+          "s": 40,
+          "c": "ecb-resiliencia-bancos-prioridad",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-17T09:50:15.390Z",
+          "p": "2026-12-02T08:00:00.000Z"
+        },
+        "a5cd4cfc443ae5e7062b": {
+          "s": 5,
+          "c": "thebanker-premios-banca-inversion",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-14T07:53:51.958Z",
+          "p": "2026-12-02T08:00:00.000Z"
+        },
+        "4784bd0bef1364423a91": {
+          "s": 15,
+          "c": "thebanker-premios-africa",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-17T09:50:15.390Z",
+          "p": "2026-12-02T08:00:00.000Z"
+        },
+        "0f8a524a8d998def4fcf": {
+          "s": 15,
+          "c": "thebanker-premios-transaction-banking",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-03T13:25:12.429Z",
+          "p": "2026-12-02T08:00:00.000Z"
+        },
+        "8691620f9023930ce68c": {
+          "s": 45,
+          "c": "wlfi-token-minimo-historico",
+          "m": "claude-opus-5-5",
+          "at": "2026-12-01T11:50:59.472Z",
           "p": "2026-12-02T08:00:00.000Z"
         },
         "d0a23103fd2439a24d75": {
@@ -21403,62 +21494,6 @@
           "at": "2026-12-04T17:58:14.582Z",
           "p": "2026-12-02T08:00:00.000Z"
         },
-        "6c3fb0ba505c02df6d9d": {
-          "s": 62,
-          "c": "krungthai-mastercard-comercio-agentico",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-02T10:53:17.234Z",
-          "p": "2026-12-02T08:00:00.000Z"
-        },
-        "84748963c86fffbe61c2": {
-          "s": 35,
-          "c": "bnp-paribas-venta-bmci",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-05T17:59:13.229Z",
-          "p": "2026-12-02T08:00:00.000Z"
-        },
-        "ef7fa9a4b3f72425f545": {
-          "s": 30,
-          "c": "wealthsimple-nuevo-ctoo",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-03T13:25:12.429Z",
-          "p": "2026-12-02T08:00:00.000Z"
-        },
-        "563ce9255635836673bb": {
-          "s": 40,
-          "c": "ecb-resiliencia-bancos-prioridad",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-17T09:50:15.390Z",
-          "p": "2026-12-02T08:00:00.000Z"
-        },
-        "a5cd4cfc443ae5e7062b": {
-          "s": 5,
-          "c": "thebanker-premios-banca-inversion",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-14T07:53:51.958Z",
-          "p": "2026-12-02T08:00:00.000Z"
-        },
-        "4784bd0bef1364423a91": {
-          "s": 15,
-          "c": "thebanker-premios-africa",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-17T09:50:15.390Z",
-          "p": "2026-12-02T08:00:00.000Z"
-        },
-        "0f8a524a8d998def4fcf": {
-          "s": 15,
-          "c": "thebanker-premios-transaction-banking",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-03T13:25:12.429Z",
-          "p": "2026-12-02T08:00:00.000Z"
-        },
-        "8691620f9023930ce68c": {
-          "s": 45,
-          "c": "wlfi-token-minimo-historico",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-01T11:50:59.472Z",
-          "p": "2026-12-02T08:00:00.000Z"
-        },
         "931fd1e7ef465d4b370a": {
           "s": 62,
           "c": "mercado-bitcoin-reactiva-operaciones-tph1a0",
@@ -21492,13 +21527,6 @@
           "c": "mercado-pago-licencia-bancaria-argentina",
           "m": "claude-opus-5-5",
           "at": "2026-12-04T17:58:14.582Z",
-          "p": "2026-12-02T08:00:00.000Z"
-        },
-        "f37cb48feb7c41864f85": {
-          "s": 40,
-          "c": "luminate-bank-adquisiciones-hipotecas",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-02T10:53:17.234Z",
           "p": "2026-12-02T08:00:00.000Z"
         },
         "aeb5c2d38320df54aee3": {
@@ -21661,20 +21689,6 @@
           "m": "claude-opus-5-5",
           "at": "2026-12-02T10:53:17.234Z",
           "p": "2026-12-01T22:21:42.000Z"
-        },
-        "91c413ac37358637cac4": {
-          "s": 80,
-          "c": "fed-fednow-intermediarios",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-02T10:53:17.234Z",
-          "p": "2026-12-01T22:17:08.000Z"
-        },
-        "323a9190d3b659b41629": {
-          "s": 55,
-          "c": "bancolombia-app-fallas",
-          "m": "claude-opus-5-5",
-          "at": "2026-12-02T10:53:17.234Z",
-          "p": "2026-12-01T21:50:32.000Z"
         }
       }
     }
